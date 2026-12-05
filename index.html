@@ -1,575 +1,204 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-CA">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Free Canadian Mortgage Calculator 2026 — Monthly Payment, CMHC &amp; Amortization | MortgageMasher</title>
-<meta name="description" content="Free Canadian mortgage calculator. Calculate your exact monthly payment using correct semi-annual compounding, CMHC insurance costs, and amortization comparison. No sign-up required.">
-<meta name="keywords" content="Canadian mortgage calculator, mortgage calculator Canada, CMHC calculator, amortization calculator, mortgage payment calculator, Canadian mortgage rules, semi-annual compounding, FHSA, mortgage broker Canada, home buying Canada">
-<meta name="author" content="P. Beal, Financial Planning Professional">
+<title>Compare Canadian Mortgage Lenders | MortgageMasher.ca</title>
+<meta name="description" content="Compare Canadian mortgage lenders, run your payment with a calculator built for Canadian rules, and get a former banker's checklist before you sign. Independent and free.">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="https://mortgagemasher.ca/">
-<meta property="og:title" content="Free Canadian Mortgage Calculator 2026 | MortgageMasher">
-<meta property="og:description" content="Calculate your exact Canadian mortgage payment with correct semi-annual compounding, CMHC insurance and amortization comparison. Free, no sign-up.">
+<meta property="og:title" content="Compare Canadian Mortgage Lenders | MortgageMasher.ca">
+<meta property="og:description" content="Run your numbers, compare lenders, and know what to check before you sign. From 28 years on the other side of the desk.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://mortgagemasher.ca/">
-<meta property="og:site_name" content="Sharpline — MortgageMasher.com">
-<meta name="twitter:card" content="summary">
-<meta name="twitter:title" content="Free Canadian Mortgage Calculator | MortgageMasher">
-<meta name="twitter:description" content="Monthly payment, CMHC insurance and amortization comparison. Built for Canadian mortgage rules. Free, no sign-up.">
-<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Mono:wght@300;400;500&display=swap" rel="stylesheet">
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "mainEntity": [
-    {"@type":"Question","name":"What is CMHC mortgage insurance in Canada?","acceptedAnswer":{"@type":"Answer","text":"CMHC (Canada Mortgage and Housing Corporation) mortgage insurance is mandatory for home purchases with a down payment of less than 20% of the purchase price. The premium ranges from 2.8% to 4.0% of the mortgage amount depending on your down payment percentage, and is added to your mortgage principal. CMHC insurance protects the lender, not the borrower, in case of default."}},
-    {"@type":"Question","name":"How is a Canadian mortgage calculated differently from a US mortgage?","acceptedAnswer":{"@type":"Answer","text":"Canadian mortgages compound interest semi-annually (twice per year) as required by the Interest Act of Canada. US mortgages compound monthly. This means the effective interest rate on a Canadian mortgage is slightly lower than the same stated rate on a US mortgage, and the calculation formula is different. Using a US mortgage calculator for a Canadian mortgage will give you a slightly incorrect payment amount."}},
-    {"@type":"Question","name":"What is the minimum down payment in Canada in 2026?","acceptedAnswer":{"@type":"Answer","text":"In Canada, the minimum down payment is 5% for homes priced up to $500,000. For homes between $500,000 and $999,999, the minimum is 5% on the first $500,000 and 10% on the remainder. For homes priced at $1,000,000 or more, the minimum down payment is 20% and CMHC insurance is not available."}},
-    {"@type":"Question","name":"Is bi-weekly better than monthly mortgage payments?","acceptedAnswer":{"@type":"Answer","text":"Accelerated bi-weekly payments result in one extra monthly payment per year (26 half-payments equals 13 full monthly payments). This can reduce a 25-year mortgage by approximately 3 years and save tens of thousands of dollars in interest over the life of the mortgage. Standard bi-weekly payments simply split the monthly payment in two and offer no additional benefit over monthly payments."}},
-    {"@type":"Question","name":"What is the mortgage stress test in Canada?","acceptedAnswer":{"@type":"Answer","text":"The Canadian mortgage stress test requires borrowers to qualify at the higher of their contract rate plus 2%, or 5.25% (whichever is greater). This means if your actual mortgage rate is 5%, you must prove you can afford payments at 7%. The stress test applies to all federally regulated lenders and is designed to ensure borrowers can handle future rate increases. As of November 2024, borrowers doing a straight switch to a new lender at renewal (keeping the same balance and amortization) are generally no longer required to re-pass the stress test."}},
-    {"@type":"Question","name":"What is the First Home Savings Account (FHSA) in Canada?","acceptedAnswer":{"@type":"Answer","text":"The FHSA is a registered savings account for first-time home buyers in Canada, introduced in 2023. You can contribute up to $8,000 per year and $40,000 lifetime. Contributions are tax-deductible (like an RRSP) and withdrawals for a qualifying home purchase are tax-free (like a TFSA). Unused contribution room carries forward. The FHSA is one of the most powerful tools available to Canadians saving for their first home."}},
-    {"@type":"Question","name":"How do I get the best mortgage rate in Canada?","acceptedAnswer":{"@type":"Answer","text":"The most effective way to get the best mortgage rate is to work with a licensed mortgage broker. Unlike going directly to your bank, a broker compares rates from multiple lenders simultaneously and is legally required to act in your best interest. In Canada, mortgage brokers are provincially regulated and their service is typically free to the borrower — they are paid by the lender. Shopping the market through a broker can save 0.25% to 0.5% on your rate, which translates to thousands of dollars over your amortization period."}},
-    {"@type":"Question","name":"What amortization period should I choose?","acceptedAnswer":{"@type":"Answer","text":"A shorter amortization period means higher monthly payments but significantly less total interest paid. A 25-year amortization is the Canadian standard, but choosing 20 years instead can save tens of thousands in interest while increasing monthly payments by roughly 15-20%. Choose the shortest amortization period where the monthly payment is comfortably within your budget. Note that insured mortgages (under 20% down) are limited to a maximum 25-year amortization period in Canada."}}
-  ]
-}
-</script>
-<style>
-  :root{
-    --ink:#0f1a0f;--paper:#f5f0e8;--sage:#4a7c59;--sage-light:#7aaa8a;--sage-pale:#d4e8da;
-    --gold:#c8922a;--cream:#faf7f0;--muted:#8a8a7a;--border:#e4ddca;--blue:#3a6b8a;--blue-pale:#c8dce8;--red:#b84444;
-    --radius-lg:18px;--radius:12px;--radius-sm:8px;
-    --shadow-xs:0 1px 2px rgba(15,26,15,0.05);
-    --shadow-sm:0 2px 8px rgba(15,26,15,0.06),0 1px 2px rgba(15,26,15,0.04);
-    --shadow-md:0 8px 24px rgba(15,26,15,0.08),0 2px 6px rgba(15,26,15,0.05);
-    --shadow-gold:0 8px 24px rgba(200,146,42,0.18);
-    --shadow-sage:0 8px 24px rgba(74,124,89,0.16);
-    --hairline:1px solid rgba(15,26,15,0.07);
-  }
-  *{margin:0;padding:0;box-sizing:border-box;}
-  body{background:var(--paper);color:var(--ink);font-family:'DM Mono',monospace;min-height:100vh;overflow-x:hidden;padding-bottom:5.5rem;}
-  body::before{content:'';position:fixed;inset:0;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)' opacity='0.04'/%3E%3C/svg%3E");pointer-events:none;z-index:100;opacity:0.5;}
-
-  /* region banner — now in-palette instead of a clashing dark green */
-  .region-banner{background:var(--ink);color:var(--sage-pale);text-align:center;padding:0.7rem 2rem;font-size:0.75rem;letter-spacing:0.05em;display:flex;align-items:center;justify-content:center;gap:0.8rem;flex-wrap:wrap;}
-  .region-banner a{color:var(--gold);text-decoration:none;font-weight:500;border:1px solid var(--gold);padding:0.35rem 0.9rem;border-radius:100px;transition:background 0.2s,color 0.2s;}
-  .region-banner a:hover{background:var(--gold);color:var(--ink);}
-
-  header{padding:2.5rem 3rem 1.5rem;display:flex;align-items:baseline;gap:1rem;position:relative;}
-  header::after{content:'';position:absolute;left:0;right:0;bottom:0;height:1px;background:linear-gradient(90deg,transparent,var(--border) 15%,var(--border) 85%,transparent);}
-  .logo{font-family:'DM Serif Display',serif;font-size:1.8rem;color:var(--sage);letter-spacing:-0.02em;}
-  .logo span{color:var(--gold);}
-  .tagline{font-size:0.7rem;color:var(--muted);letter-spacing:0.15em;text-transform:uppercase;}
-
-  nav{position:fixed;bottom:0;left:0;right:0;padding:0.8rem 3rem;background:var(--cream);display:flex;gap:1.5rem;font-size:0.72rem;z-index:99;justify-content:center;box-shadow:0 -8px 24px rgba(15,26,15,0.08);border-top:var(--hairline);}
-  nav a{color:var(--sage);text-decoration:none;letter-spacing:0.08em;text-transform:uppercase;transition:color 0.2s;}
-  nav a:hover{color:var(--gold);}
-
-  .calc-wrap{max-width:960px;margin:0 auto;padding:0 2rem;}
-
-  /* hero gets a soft wash instead of sitting flat on the page background */
-  .hero-band{background:radial-gradient(ellipse 120% 100% at 50% 0%,var(--sage-pale) 0%,var(--paper) 62%);padding:3rem 2rem 2rem;margin:0 -2rem;}
-  .hero{text-align:center;margin-bottom:0;max-width:640px;margin-left:auto;margin-right:auto;}
-  .hero h1{font-family:'DM Serif Display',serif;font-size:2.6rem;color:var(--ink);margin-bottom:0.7rem;line-height:1.15;letter-spacing:-0.01em;}
-  .hero h1 span{color:var(--sage);font-style:italic;}
-  .hero p{font-size:0.82rem;color:var(--muted);line-height:1.8;max-width:520px;margin:0 auto 1.2rem;}
-  .ca-badge{display:inline-flex;align-items:center;gap:0.6rem;background:var(--cream);border:var(--hairline);box-shadow:var(--shadow-xs);border-radius:100px;padding:0.5rem 1.1rem;font-size:0.68rem;color:var(--muted);}
-
-  /* editorial reading list — plain, no fills, no shadows; reads as "further reading" not a marketing card */
-  .reading-list{border-top:var(--hairline);margin:2rem 0 1.8rem;}
-  .reading-item{display:flex;justify-content:space-between;align-items:center;gap:2.5rem;padding:1.4rem 0;border-bottom:var(--hairline);}
-  .reading-main{flex:1;min-width:0;}
-  .reading-eyebrow{display:block;font-size:0.6rem;letter-spacing:0.14em;text-transform:uppercase;color:var(--gold);margin-bottom:0.4rem;}
-  .reading-item.sage .reading-eyebrow{color:var(--sage);}
-  .reading-title{display:block;font-family:'DM Serif Display',serif;font-size:1.2rem;color:var(--ink);text-decoration:none;line-height:1.3;margin-bottom:0.35rem;transition:color 0.15s;}
-  .reading-title:hover{color:var(--sage);}
-  .reading-desc{font-size:0.76rem;color:var(--muted);line-height:1.65;margin:0;max-width:480px;}
-  .reading-link{flex:none;font-size:0.68rem;letter-spacing:0.08em;text-transform:uppercase;color:var(--sage);text-decoration:none;white-space:nowrap;border-bottom:1px solid transparent;transition:border-color 0.15s;}
-  .reading-link:hover{border-color:var(--sage);}
-  .inline-cta{text-align:center;font-size:0.8rem;color:var(--muted);margin:2rem 0;line-height:1.7;}
-  .inline-cta a{color:var(--sage);font-weight:500;text-decoration:underline;}
-  @media(max-width:680px){.reading-item{flex-direction:column;align-items:flex-start;gap:0.6rem;}}
-
-  .input-grid{display:grid;grid-template-columns:1fr 1fr;gap:1.5rem;margin-bottom:1.5rem;}
-  .panel{background:var(--cream);border:var(--hairline);border-radius:var(--radius-lg);box-shadow:var(--shadow-sm);padding:2rem;}
-  .panel-title{font-family:'DM Serif Display',serif;font-size:1.2rem;margin-bottom:1.5rem;color:var(--ink);display:flex;align-items:center;gap:0.5rem;}
-  .panel-title::after{content:'';flex:1;height:1px;background:var(--border);}
-  .field{margin-bottom:1.2rem;}
-  label{display:block;font-size:0.65rem;letter-spacing:0.12em;text-transform:uppercase;color:var(--muted);margin-bottom:0.4rem;}
-  .input-wrap{position:relative;}
-  .input-wrap .prefix{position:absolute;left:0.7rem;top:50%;transform:translateY(-50%);color:var(--muted);font-size:0.78rem;pointer-events:none;}
-  .input-wrap .suffix{position:absolute;right:0.7rem;top:50%;transform:translateY(-50%);color:var(--muted);font-size:0.72rem;pointer-events:none;}
-  input[type="number"],select{width:100%;background:var(--paper);border:var(--hairline);border-radius:var(--radius-sm);padding:0.65rem 0.85rem;font-family:'DM Mono',monospace;font-size:0.92rem;color:var(--ink);outline:none;transition:border-color 0.2s,box-shadow 0.2s;-moz-appearance:textfield;}
-  input[type="number"]::-webkit-inner-spin-button,input[type="number"]::-webkit-outer-spin-button{-webkit-appearance:none;}
-  .has-prefix input{padding-left:2.2rem;}
-  .has-suffix input{padding-right:2.2rem;}
-  input:focus,select:focus{border-color:var(--sage);box-shadow:0 0 0 3px rgba(74,124,89,0.14);}
-  .field-hint{font-size:0.62rem;color:var(--muted);margin-top:0.3rem;line-height:1.5;}
-  .cmhc-notice{background:var(--blue-pale);border-left:3px solid var(--blue);padding:0.7rem 1rem;border-radius:0 var(--radius-sm) var(--radius-sm) 0;font-size:0.72rem;color:var(--blue);line-height:1.6;margin-top:0.8rem;display:none;}
-  .calc-btn{width:100%;background:var(--sage);color:white;border:none;border-radius:100px;padding:1rem;font-family:'DM Mono',monospace;font-size:0.85rem;letter-spacing:0.1em;text-transform:uppercase;cursor:pointer;transition:background 0.2s,transform 0.1s,box-shadow 0.2s;margin-top:1rem;box-shadow:var(--shadow-sage);}
-  .calc-btn:hover{background:#3d6849;transform:translateY(-1px);}
-  .calc-btn:active{transform:scale(0.99);}
-  .results{opacity:0;transform:translateY(10px);transition:opacity 0.4s,transform 0.4s;}
-  .results.visible{opacity:1;transform:translateY(0);}
-  .summary-cards{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-bottom:2rem;}
-  .s-card{background:var(--cream);border:var(--hairline);border-radius:var(--radius);box-shadow:var(--shadow-xs);padding:1.2rem;animation:fadeUp 0.4s ease both;}
-  .s-card.highlight{background:var(--sage-pale);border-color:rgba(74,124,89,0.3);}
-  .s-card.blue{background:var(--blue-pale);border-color:rgba(58,107,138,0.3);}
-  .s-card.gold{background:#fdf3e0;border-color:rgba(200,146,42,0.3);}
-  @keyframes fadeUp{from{opacity:0;transform:translateY(8px);}to{opacity:1;transform:translateY(0);}}
-  .s-card-label{font-size:0.58rem;letter-spacing:0.12em;text-transform:uppercase;color:var(--muted);margin-bottom:0.3rem;}
-  .s-card-value{font-family:'DM Serif Display',serif;font-size:1.5rem;color:var(--ink);line-height:1.1;margin-bottom:0.2rem;}
-  .s-card.highlight .s-card-value{color:var(--sage);}
-  .s-card.blue .s-card-value{color:var(--blue);}
-  .s-card.gold .s-card-value{color:var(--gold);}
-  .s-card-sub{font-size:0.62rem;color:var(--muted);line-height:1.5;}
-  .breakdown-section{display:grid;grid-template-columns:1fr 1fr;gap:1.5rem;margin-bottom:2rem;}
-  .breakdown-panel{background:var(--cream);border:var(--hairline);border-radius:var(--radius);box-shadow:var(--shadow-xs);padding:1.8rem;}
-  .breakdown-title{font-family:'DM Serif Display',serif;font-size:1.1rem;margin-bottom:1.2rem;display:flex;align-items:center;gap:0.5rem;}
-  .breakdown-title::after{content:'';flex:1;height:1px;background:var(--border);}
-  .stack-bar{height:16px;border-radius:100px;overflow:hidden;display:flex;margin-bottom:1rem;}
-  .stack-principal{background:var(--sage);transition:width 0.8s ease;}
-  .stack-interest{background:var(--gold);transition:width 0.8s ease;}
-  .stack-cmhc{background:var(--blue);transition:width 0.8s ease;}
-  .stack-legend{display:flex;flex-direction:column;gap:0.5rem;}
-  .legend-item{display:flex;align-items:center;gap:0.6rem;font-size:0.72rem;}
-  .legend-dot{width:10px;height:10px;border-radius:3px;flex-shrink:0;}
-  .legend-dot.principal{background:var(--sage);}
-  .legend-dot.interest{background:var(--gold);}
-  .legend-dot.cmhc{background:var(--blue);}
-  .legend-label{color:var(--muted);flex:1;}
-  .legend-value{color:var(--ink);font-weight:500;}
-  .comp-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:0.9rem;margin-top:1rem;}
-  .comp-card{background:var(--paper);border:var(--hairline);border-radius:var(--radius-sm);padding:1rem;text-align:center;transition:box-shadow 0.2s;}
-  .comp-card.active{border-color:rgba(74,124,89,0.35);background:var(--sage-pale);box-shadow:var(--shadow-xs);}
-  .comp-period{font-size:0.65rem;letter-spacing:0.1em;text-transform:uppercase;color:var(--muted);margin-bottom:0.3rem;}
-  .comp-payment{font-family:'DM Serif Display',serif;font-size:1.2rem;color:var(--ink);margin-bottom:0.2rem;}
-  .comp-card.active .comp-payment{color:var(--sage);}
-  .comp-interest{font-size:0.68rem;color:var(--muted);}
-  .comp-saving{font-size:0.65rem;color:var(--sage);margin-top:0.3rem;font-weight:500;}
-  .cmhc-panel{background:var(--blue-pale);border:1px solid rgba(58,107,138,0.3);border-radius:var(--radius);padding:1.8rem;margin-bottom:2rem;display:none;}
-  .cmhc-title{font-family:'DM Serif Display',serif;font-size:1.1rem;margin-bottom:1rem;color:var(--blue);display:flex;align-items:center;gap:0.5rem;}
-  .cmhc-title::after{content:'';flex:1;height:1px;background:#a0c4d8;}
-  .cmhc-grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:1rem;}
-  .cmhc-item{background:white;border-radius:var(--radius-sm);padding:0.8rem;text-align:center;box-shadow:var(--shadow-xs);}
-  .cmhc-item-label{font-size:0.6rem;letter-spacing:0.1em;text-transform:uppercase;color:var(--muted);margin-bottom:0.2rem;}
-  .cmhc-item-value{font-family:'DM Serif Display',serif;font-size:1.2rem;color:var(--blue);}
-  .cmhc-note{font-size:0.68rem;color:var(--blue);line-height:1.6;margin-top:0.8rem;}
-  .broker-callout{background:var(--sage-pale);border-left:3px solid var(--sage);padding:1rem 1.2rem;border-radius:0 var(--radius-sm) var(--radius-sm) 0;font-size:0.78rem;color:var(--sage);line-height:1.6;margin-bottom:1.5rem;}
-  .broker-callout strong{color:var(--ink);}
-  .tip-box{background:var(--sage-pale);border-left:3px solid var(--sage);padding:1rem 1.2rem;border-radius:0 var(--radius-sm) var(--radius-sm) 0;font-size:0.78rem;color:var(--sage);line-height:1.6;margin-bottom:2rem;}
-  .tip-box strong{color:var(--ink);}
-  .tip-box a{color:var(--sage);font-weight:500;text-decoration:underline;}
-  .share-row{display:grid;grid-template-columns:1fr 1fr;gap:0.8rem;margin-bottom:2rem;}
-  .btn-secondary{width:100%;background:transparent;color:var(--sage);border:1.5px solid var(--sage);border-radius:100px;padding:0.85rem;font-family:'DM Mono',monospace;font-size:0.8rem;letter-spacing:0.1em;text-transform:uppercase;cursor:pointer;transition:background 0.2s;}
-  .btn-secondary:hover{background:var(--sage-pale);}
-  .btn-gold{width:100%;background:var(--gold);color:white;border:none;border-radius:100px;padding:0.85rem;font-family:'DM Mono',monospace;font-size:0.8rem;letter-spacing:0.1em;text-transform:uppercase;cursor:pointer;transition:background 0.2s;box-shadow:var(--shadow-gold);}
-  .btn-gold:hover{background:#b07820;}
-  .content-wrap{max-width:960px;margin:0 auto;padding:0 2rem;}
-  .section{background:var(--cream);border:var(--hairline);border-radius:var(--radius-lg);box-shadow:var(--shadow-sm);padding:2.2rem;margin-bottom:1.5rem;}
-  .section h2{font-family:'DM Serif Display',serif;font-size:1.6rem;color:var(--ink);margin-bottom:1.1rem;padding-bottom:0.7rem;border-bottom:var(--hairline);}
-  .section h3{font-family:'DM Serif Display',serif;font-size:1.1rem;color:var(--sage);margin:1.3rem 0 0.5rem;}
-  .section p{font-size:0.82rem;line-height:1.9;color:var(--ink);margin-bottom:0.8rem;}
-  .section ul{margin:0.5rem 0 0.8rem 1.2rem;}
-  .section ul li{font-size:0.82rem;line-height:1.9;color:var(--ink);margin-bottom:0.4rem;}
-
-  .steps-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem;margin:1.2rem 0;}
-  .step-card{padding:0.2rem 0;}
-  .step-number{font-family:'DM Serif Display',serif;font-size:2.1rem;color:var(--sage-pale);line-height:1;margin-bottom:0.5rem;-webkit-text-stroke:1px rgba(74,124,89,0.35);}
-  .step-title{font-size:0.8rem;font-weight:500;color:var(--sage);margin-bottom:0.4rem;}
-  .step-desc{font-size:0.73rem;color:var(--muted);line-height:1.7;}
-
-  .tip-list{border-top:var(--hairline);margin-top:1.2rem;}
-  .tip-row{display:flex;gap:1.2rem;padding:1.3rem 0;border-bottom:var(--hairline);}
-  .tip-row-icon{flex:none;width:1.5rem;text-align:center;font-size:1.05rem;line-height:1.7;color:var(--sage);}
-  .tip-row-body{flex:1;min-width:0;}
-  .tip-row-title{font-size:0.85rem;font-weight:500;color:var(--ink);margin-bottom:0.35rem;}
-  .tip-row-text{font-size:0.78rem;color:var(--muted);line-height:1.8;}
-  .tip-row-text a{color:var(--sage);font-weight:500;text-decoration:underline;}
-
-  .list-heading{font-family:'DM Serif Display',serif;font-size:1.3rem;color:var(--ink);margin:2rem 0 0.3rem;}
-  .list-subheading{font-size:0.78rem;color:var(--muted);margin-bottom:0.5rem;}
-  .cmhc-table{width:100%;border-collapse:collapse;font-size:0.78rem;margin-top:1rem;border-radius:var(--radius-sm);overflow:hidden;}
-  .cmhc-table th{font-size:0.65rem;letter-spacing:0.1em;text-transform:uppercase;color:var(--muted);padding:0.7rem 0.9rem;text-align:left;background:var(--paper);border-bottom:2px solid var(--border);}
-  .cmhc-table td{padding:0.75rem 0.9rem;border-bottom:1px solid var(--border);color:var(--ink);}
-  .cmhc-table tr:last-child td{border-bottom:none;}
-  .cmhc-table .highlight-row td{background:var(--sage-pale);font-weight:500;}
-
-  .faq-item{border-bottom:var(--hairline);padding:1.1rem 0;}
-  .faq-item:last-child{border-bottom:none;}
-  .faq-q{font-size:0.88rem;font-weight:500;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:1rem;}
-  .faq-q::after{content:'＋';color:var(--sage);font-size:1rem;flex-shrink:0;transition:transform 0.2s;}
-  .faq-item.open .faq-q::after{content:'－';}
-  .faq-a{font-size:0.8rem;line-height:1.9;color:var(--muted);display:none;padding-top:0.7rem;}
-  .faq-item.open .faq-a{display:block;}
-
-  .broker-section{background:linear-gradient(135deg,#fdf3e0,#fbecd0);border:1px solid rgba(200,146,42,0.3);border-radius:var(--radius-lg);box-shadow:var(--shadow-gold);padding:2.2rem;margin-bottom:1.5rem;}
-  .broker-section h2{font-family:'DM Serif Display',serif;font-size:1.45rem;color:var(--gold);margin-bottom:0.8rem;}
-  .broker-section p{font-size:0.82rem;line-height:1.9;color:var(--ink);margin-bottom:0.8rem;}
-  .broker-points{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin-top:1rem;}
-  .broker-point{background:white;border-radius:var(--radius-sm);padding:1.1rem;font-size:0.78rem;line-height:1.7;color:var(--ink);box-shadow:var(--shadow-xs);}
-  .broker-point strong{color:var(--gold);display:block;margin-bottom:0.25rem;}
-  .broker-disclaimer{font-size:0.72rem;color:var(--muted);margin-top:1rem;font-style:italic;}
-
-  .tool-list{border-top:var(--hairline);}
-  .tool-row{display:flex;align-items:center;gap:1.2rem;padding:1.2rem 0;border-bottom:var(--hairline);text-decoration:none;color:inherit;transition:padding-left 0.15s;}
-  .tool-row:hover{padding-left:0.35rem;}
-  .tool-row-icon{flex:none;width:1.5rem;text-align:center;font-size:1.05rem;}
-  .tool-row-body{flex:1;min-width:0;}
-  .tool-row-name{font-size:0.84rem;font-weight:500;color:var(--sage);margin-bottom:0.25rem;}
-  .tool-row-desc{font-size:0.73rem;color:var(--muted);line-height:1.65;}
-  .tool-row-link{flex:none;font-size:0.66rem;letter-spacing:0.06em;text-transform:uppercase;color:var(--gold);white-space:nowrap;}
-  .tool-row.external{opacity:0.75;}
-  .tool-row.external .tool-row-name{color:var(--muted);}
-  .tool-row.external .tool-row-desc::after{content:'· External tool, not affiliated with Sharpline';display:block;font-size:0.62rem;letter-spacing:0.04em;text-transform:uppercase;color:var(--muted);margin-top:0.3rem;}
-
-  .modal-overlay{display:none;position:fixed;inset:0;background:rgba(15,26,15,0.5);z-index:200;align-items:center;justify-content:center;}
-  .modal-overlay.open{display:flex;}
-  .modal{background:var(--cream);border:var(--hairline);border-radius:var(--radius-lg);box-shadow:var(--shadow-md);padding:2rem;width:100%;max-width:420px;margin:1rem;}
-  .modal-title{font-family:'DM Serif Display',serif;font-size:1.2rem;margin-bottom:1.2rem;color:var(--sage);}
-  .modal-close{float:right;background:none;border:none;color:var(--muted);font-size:1.2rem;cursor:pointer;width:auto;padding:0;margin:0;line-height:1;}
-  .modal-close:hover{color:var(--ink);}
-  .modal input{width:100%;background:var(--paper);border:var(--hairline);border-radius:var(--radius-sm);padding:0.65rem 0.85rem;font-family:'DM Mono',monospace;font-size:0.88rem;color:var(--ink);outline:none;margin-bottom:1rem;}
-  .modal input:focus{border-color:var(--sage);box-shadow:0 0 0 3px rgba(74,124,89,0.12);}
-  .modal label{display:block;font-size:0.65rem;letter-spacing:0.12em;text-transform:uppercase;color:var(--muted);margin-bottom:0.4rem;}
-  .modal-note{font-size:0.65rem;color:var(--muted);margin-top:0.8rem;line-height:1.5;}
-
-  footer{text-align:center;padding:1.8rem 2rem 1.5rem;font-size:0.65rem;color:var(--muted);letter-spacing:0.08em;border-top:var(--hairline);margin-top:1rem;line-height:2;}
-  footer a{color:var(--sage);text-decoration:none;}
-  footer a:hover{color:var(--gold);}
-
-  @media(max-width:680px){
-    header{padding:1.5rem;flex-direction:column;gap:0.3rem;}
-    .hero h1{font-size:2rem;}
-    .input-grid{grid-template-columns:1fr;}
-    .summary-cards{grid-template-columns:1fr 1fr;}
-    .breakdown-section{grid-template-columns:1fr;}
-    .comp-grid{grid-template-columns:1fr;}
-    .cmhc-grid{grid-template-columns:1fr;}
-    .steps-grid{grid-template-columns:1fr;}
-    .broker-points{grid-template-columns:1fr;}
-    .share-row{grid-template-columns:1fr;}
-    nav{padding:0.8rem 1rem;gap:0.8rem;font-size:0.65rem;}
-    .tool-row,.tip-row{gap:0.8rem;}
-  }
-  @media print{body::before,nav,.share-row,.calc-btn{display:none !important;}.results{opacity:1 !important;transform:none !important;}}
-</style>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Fraunces:ital,opsz,wght@0,9..144,600;1,9..144,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/site.css">
 </head>
 <body>
-
-<div class="region-banner">
-  🇺🇸 Looking for the US version?
-  <a href="https://mortgagemasher.com" target="_blank" rel="noopener">Visit mortgagemasher.com →</a>
-</div>
-
-<header>
-  <div class="logo">Sharpline<span>.</span></div>
-  <div class="tagline">Canadian Mortgage Calculator | mortgagemasher.ca</div>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="index.html">MortgageMasher<span>.ca</span></a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="mainNav">Menu</button>
+    <nav class="main-nav" id="mainNav">
+      <a href="index.html#lenders">Compare lenders</a>
+      <a href="index.html#calculator">Calculator</a>
+      <a href="index.html#checklist">Before you sign</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+      <a class="btn btn-sm" href="index.html#lenders">See lenders</a>
+    </nav>
+  </div>
 </header>
 
-<div class="hero-band">
-  <div class="calc-wrap">
-    <div class="hero">
-      <h1>Canadian <span>Mortgage</span> Calculator</h1>
-      <p>Calculate your exact monthly payment, CMHC insurance costs and amortization comparison — built specifically for Canadian mortgage rules.</p>
-      <div class="ca-badge">
-        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 450" width="28" height="14" style="border-radius:2px;"><rect width="900" height="450" fill="#fff"/><rect width="225" height="450" fill="#d80000"/><rect x="675" width="225" height="450" fill="#d80000"/><path d="M450 90 l30 80 h85 l-68 50 26 85-73-53-73 53 26-85-68-50h85z" fill="#d80000"/></svg>
-        Optimised for Canadian mortgages · Semi-annual compounding · CMHC 2026 rates · CA$
+<main>
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <span class="eyebrow">Canadian mortgages · Independent</span>
+      <h1>Compare lenders with a <em>former banker</em> in your corner.</h1>
+      <p class="lede">Run your numbers, compare Canadian lenders side by side, and know exactly what to check before you sign, from someone who spent 28 years on the other side of the desk.</p>
+      <div class="hero-actions">
+        <a class="btn" href="#lenders">Compare lenders →</a>
+        <a class="btn btn-ghost" href="#calculator">Run my numbers</a>
+      </div>
+      <ul class="trust-list">
+        <li>Canadian lenders only</li>
+        <li>Free to use</li>
+        <li>We never see your application</li>
+      </ul>
+    </div>
+    <aside class="hero-card">
+      <p class="label">What I look at first</p>
+      <blockquote>The rate gets the attention. The penalty, the prepayment rules and the type of charge decide what the mortgage really costs you.</blockquote>
+      <p class="who"><strong>P. Beal</strong> · 28 years in banking &amp; financial planning</p>
+    </aside>
+  </div>
+</section>
+
+<section class="band">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>How it works</h2>
+      <p>No forms to fill in here. You apply directly with the lender you choose.</p>
+    </div>
+    <div class="steps">
+      <div class="step"><h3>Run your numbers</h3><p>See your payment, default insurance and total interest using Canadian semi-annual compounding.</p></div>
+      <div class="step"><h3>Compare lenders</h3><p>Filter by what you need: buying, renewing, refinancing or self-employed income.</p></div>
+      <div class="step"><h3>Apply with the lender</h3><p>The link takes you to the lender's own site. Your application goes to them, not to us.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="lenders">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>Compare Canadian lenders</h2>
+      <p>Each lender is picked for a reason, and the reason is written on the card. Rates change daily, so check the lender's site for today's numbers.</p>
+    </div>
+    <p class="disclosure"><strong>Affiliate disclosure:</strong> We may be paid when you apply through links on this page. It costs you nothing and doesn't change the rate you're offered. <a href="disclosure.html">How we earn money</a></p>
+    <div class="filters" role="group" aria-label="Filter lenders">
+      <button class="chip" data-filter="all" aria-pressed="true">All</button>
+      <button class="chip" data-filter="buying" aria-pressed="false">Buying</button>
+      <button class="chip" data-filter="first-time" aria-pressed="false">First-time buyers</button>
+      <button class="chip" data-filter="renewing" aria-pressed="false">Renewing</button>
+      <button class="chip" data-filter="refinancing" aria-pressed="false">Refinancing</button>
+      <button class="chip" data-filter="self-employed" aria-pressed="false">Self-employed</button>
+    </div>
+    <div class="lender-grid" id="lenderGrid"></div>
+  </div>
+</section>
+
+<section id="calculator" class="band">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>Run your numbers first</h2>
+      <p>Built for Canadian rules: semi-annual compounding, minimum down payments, and mortgage default insurance premiums.</p>
+    </div>
+    <div class="calc">
+      <form class="panel" id="calcForm" novalidate>
+        <div class="fields">
+          <div class="field full"><label for="price">Home price ($)</label><input type="number" id="price" value="650000" min="0" step="1000" inputmode="numeric"></div>
+          <div class="field"><label for="down">Down payment ($)</label><input type="number" id="down" value="130000" min="0" step="1000" inputmode="numeric"></div>
+          <div class="field"><label for="downPct">Down payment (%)</label><input type="number" id="downPct" value="20" min="0" max="100" step="0.1" inputmode="decimal"></div>
+          <div class="field"><label for="rate">Interest rate (%)</label><input type="number" id="rate" value="4.29" min="0" max="25" step="0.01" inputmode="decimal"><p class="hint">Use a rate quoted by a lender</p></div>
+          <div class="field"><label for="amort">Amortization</label>
+            <select id="amort"><option value="15">15 years</option><option value="20">20 years</option><option value="25" selected>25 years</option><option value="30">30 years</option></select>
+          </div>
+          <div class="field full"><label for="freq">Payment frequency</label>
+            <select id="freq"><option value="monthly" selected>Monthly</option><option value="semi-monthly">Semi-monthly</option><option value="bi-weekly">Bi-weekly</option><option value="acc-bi-weekly">Accelerated bi-weekly</option><option value="weekly">Weekly</option></select>
+          </div>
+        </div>
+      </form>
+      <div class="panel" aria-live="polite">
+        <div class="result-main"><p class="label" id="outLabel">Monthly payment</p><p class="big" id="outPay">—</p></div>
+        <div class="result-rows">
+          <div><span>Mortgage before insurance</span><span id="outLoan">—</span></div>
+          <div><span>Default insurance premium</span><span id="outPrem">—</span></div>
+          <div><span>Total mortgage</span><span id="outPrincipal">—</span></div>
+          <div><span>Total interest over amortization</span><span id="outInt">—</span></div>
+        </div>
+        <p class="calc-note" id="calcNote"></p>
+        <a class="btn" href="#lenders" style="width:100%">See lenders for this mortgage →</a>
       </div>
     </div>
   </div>
-</div>
+</section>
 
-<div class="calc-wrap">
-
-  <div class="reading-list">
-    <div class="reading-item">
-      <div class="reading-main">
-        <span class="reading-eyebrow">Before you renew</span>
-        <a href="renewal-truth.html" class="reading-title">What your bank won't tell you at renewal</a>
-        <p class="reading-desc">From someone who spent 28 years on the other side of the desk.</p>
-      </div>
-      <a href="renewal-truth.html" class="reading-link">Read →</a>
+<section id="checklist" class="band-dark">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>Before you sign: a banker's checklist</h2>
+      <p>The questions I'd want answered before taking any mortgage, whoever the lender is.</p>
     </div>
-    <div class="reading-item sage">
-      <div class="reading-main">
-        <span class="reading-eyebrow">New here?</span>
-        <a href="amortization-guide.html" class="reading-title">The complete guide to Canadian mortgage amortization</a>
-        <p class="reading-desc">CMHC insurance, semi-annual compounding, and payment frequency strategies — explained plainly.</p>
-      </div>
-      <a href="amortization-guide.html" class="reading-link">Read →</a>
+    <div class="checklist">
+      <div class="check"><h3>How is the penalty calculated?</h3><p>On a fixed rate, breaking early usually costs three months' interest or the interest rate differential, whichever is more. Some lenders work out the differential in a way that makes it much larger. Ask for the formula in writing.</p></div>
+      <div class="check"><h3>What are the prepayment privileges?</h3><p>Most lenders let you pay down a set percentage each year and raise your payment without penalty. The limits vary a lot, and they matter if you expect a bonus, an inheritance or a home sale.</p></div>
+      <div class="check"><h3>Standard or collateral charge?</h3><p>A collateral charge can be registered for more than you borrow. It can make it harder or more expensive to switch lenders at renewal. Know which one you're signing.</p></div>
+      <div class="check"><h3>Can I port it or blend it?</h3><p>If you might move before the term ends, find out whether the mortgage can move with you, and on what terms, so you don't pay a penalty to buy your next home.</p></div>
+      <div class="check"><h3>How long is the rate hold?</h3><p>A rate hold protects you while you shop for a home. Ask how long it lasts and whether you get the lower rate if rates fall before closing.</p></div>
+      <div class="check"><h3>Am I just signing the renewal letter?</h3><p>Your current lender's renewal offer is a starting point, not the final price. Compare it with other lenders before your renewal date. Switching is often easier than people expect.</p></div>
     </div>
   </div>
+</section>
 
-  <div class="input-grid">
-    <div class="panel">
-      <div class="panel-title">Property &amp; Loan</div>
-      <div class="field"><label>Currency</label><select id="currency" disabled style="opacity:0.6;cursor:not-allowed;"><option value="CA$" selected>CA$ — Canadian Dollar</option></select></div>
-      <div class="field"><label>Home Price</label><div class="input-wrap has-prefix"><span class="prefix">$</span><input type="number" id="homePrice" placeholder="650,000" min="0" value="650000" /></div></div>
-      <div class="field"><label>Down Payment</label>
-        <div class="input-wrap has-prefix"><span class="prefix">$</span><input type="number" id="downPayment" placeholder="130,000" min="0" value="130000" oninput="syncDownPct()" /></div>
-        <div class="input-wrap has-suffix" style="margin-top:0.5rem;"><input type="number" id="downPct" placeholder="20" min="0" max="100" step="0.1" value="20" oninput="syncDownAmt()" /><span class="suffix">%</span></div>
-        <div class="field-hint" id="cmhcNotice" style="display:none;">⚠️ Down payment under 20% — CMHC mortgage insurance applies.</div>
-      </div>
-      <div class="field"><label>Annual Interest Rate</label><div class="input-wrap has-suffix"><input type="number" id="rate" placeholder="5.25" min="0" max="30" step="0.01" value="5.25" /><span class="suffix">%</span></div></div>
-      <div class="field"><label>Amortization Period</label>
-        <select id="amortization"><option value="10">10 years</option><option value="15">15 years</option><option value="20">20 years</option><option value="25" selected>25 years</option><option value="30">30 years</option></select>
-        <div class="field-hint">Max 25 years for insured mortgages (under 20% down)</div>
-      </div>
-      <div class="field"><label>Payment Frequency</label>
-        <select id="frequency"><option value="12" selected>Monthly</option><option value="24">Semi-Monthly (twice/month)</option><option value="26">Bi-Weekly (every 2 weeks)</option><option value="52">Weekly</option></select>
+<section>
+  <div class="wrap">
+    <div class="about-strip">
+      <div class="monogram">PB</div>
+      <div>
+        <h2>Who's behind this site</h2>
+        <p>I'm P. Beal. I spent 28 years in banking and financial planning, and I've owned small businesses for 19 years. I've sat on both sides of the mortgage conversation, and I know which details get skipped.</p>
+        <p>MortgageMasher.ca is independent. I'm not a lender or a mortgage broker, and I don't see your application. <a href="about.html">More about me</a></p>
       </div>
     </div>
-    <div class="panel">
-      <div class="panel-title">Additional Costs</div>
-      <div class="field"><label>Annual Property Tax</label><div class="input-wrap has-prefix"><span class="prefix">$</span><input type="number" id="propTax" placeholder="4,500" min="0" value="4500" /></div><div class="field-hint">Typical: 0.5%–1.5% of home value per year</div></div>
-      <div class="field"><label>Monthly Condo/Strata Fee</label><div class="input-wrap has-prefix"><span class="prefix">$</span><input type="number" id="condoFee" placeholder="0" min="0" value="0" /></div><div class="field-hint">Enter 0 if not applicable</div></div>
-      <div class="field"><label>Monthly Home Insurance</label><div class="input-wrap has-prefix"><span class="prefix">$</span><input type="number" id="insurance" placeholder="150" min="0" value="150" /></div></div>
-      <p style="font-size:0.68rem;color:var(--muted);text-align:center;margin-top:1.2rem;line-height:1.6;">✏️ Edit the fields with your details then tap Calculate. <a href="amortization-guide.html" style="color:var(--sage);font-weight:bold;text-decoration:underline;">Learn about amortization →</a></p>
-      <button class="calc-btn" onclick="calculate()">Calculate My Mortgage →</button>
-    </div>
   </div>
+</section>
 
-  <div class="results" id="results">
-    <div class="summary-cards" id="summaryCards"></div>
-    <div class="breakdown-section">
-      <div class="breakdown-panel">
-        <div class="breakdown-title">Total Cost Breakdown</div>
-        <div class="stack-bar"><div class="stack-principal" id="barPrincipal" style="width:0%"></div><div class="stack-interest" id="barInterest" style="width:0%"></div><div class="stack-cmhc" id="barCmhc" style="width:0%"></div></div>
-        <div class="stack-legend" id="stackLegend"></div>
+<section class="band">
+  <div class="wrap narrow faq">
+    <div class="section-head"><h2>Questions</h2></div>
+    <details><summary>Is MortgageMasher.ca free?</summary><p>Yes. You never pay us anything. Some lender links are affiliate links, which means the lender or partner may pay us if you apply or get a mortgage through them. That doesn't change your rate.</p></details>
+    <details><summary>Are you a mortgage broker?</summary><p>No. MortgageMasher.ca publishes information and links to lenders and brokerages. We don't arrange mortgages, take applications, or give personal advice. The lenders and brokerages you apply with are responsible for your application and the advice they give you.</p></details>
+    <details><summary>How are lenders chosen?</summary><p>Each lender is listed for a specific reason, written on its card. Being an affiliate partner doesn't buy a place on the page, and we tell you when a link is an affiliate link. See our <a href="disclosure.html">affiliate disclosure</a>.</p></details>
+    <details><summary>Do you see my personal information?</summary><p>No. The calculator runs in your browser and nothing you type is sent to us. When you click through to a lender, you're on their site and their privacy policy applies.</p></details>
+    <details><summary>Why are no rates shown?</summary><p>Mortgage rates change daily and depend on your situation. Showing rates here would quickly go out of date, so each lender's site shows their current rates.</p></details>
+  </div>
+</section>
+</main>
+
+<script src="js/lenders.js"></script>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <a class="brand" href="index.html">MortgageMasher<span>.ca</span></a>
+        <p style="margin-top:.8rem;max-width:26rem;">Independent comparison of Canadian mortgage lenders, from someone who spent 28 years in banking and financial planning.</p>
       </div>
-      <div class="breakdown-panel">
-        <div class="breakdown-title">Amortization Comparison</div>
-        <div class="comp-grid" id="compGrid"></div>
+      <div>
+        <h4>Site</h4>
+        <ul>
+          <li><a href="index.html#lenders">Compare lenders</a></li>
+          <li><a href="index.html#calculator">Calculator</a></li>
+          <li><a href="index.html#checklist">Before you sign</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>About</h4>
+        <ul>
+          <li><a href="about.html">About</a></li>
+          <li><a href="disclosure.html">Affiliate disclosure</a></li>
+          <li><a href="privacy.html">Privacy policy</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
       </div>
     </div>
-    <div class="cmhc-panel" id="cmhcPanel">
-      <div class="cmhc-title">🇨🇦 CMHC Mortgage Insurance</div>
-      <div class="cmhc-grid" id="cmhcGrid"></div>
-      <p class="cmhc-note" id="cmhcNote"></p>
-    </div>
-    <div class="broker-callout">
-      💬 <strong>These results are estimates for planning purposes.</strong> For your actual mortgage rate and qualification, we recommend speaking with a licensed mortgage broker who can shop multiple lenders on your behalf — typically at no cost to you. A broker can often find rates 0.25–0.5% lower than going directly to your bank.
-    </div>
-    <div class="tip-box" id="tipBox"></div>
-
-    <p class="inline-cta">Want to understand these numbers deeper? <a href="amortization-guide.html">Read the full amortization guide →</a></p>
-
-    <div class="share-row">
-      <button class="btn-secondary" onclick="window.print()">🖨️ Print Results</button>
-      <button class="btn-gold" onclick="openEmailModal()">✉️ Email Results</button>
+    <div class="legal">
+      MortgageMasher.ca is operated by Sharpline Emergence Ltd., Chilliwack, BC. We are not a lender or a mortgage brokerage, and nothing on this site is financial advice. Some links are affiliate links: if you apply through them we may be paid, at no cost to you. <a href="disclosure.html">How we earn money</a>. Calculator results are estimates; your lender will confirm actual rates, payments and approval. © <span data-year>2026</span> Sharpline Emergence Ltd.
     </div>
   </div>
-</div>
-
-<div class="content-wrap">
-
-  <div class="section">
-    <h2>How the Canadian Mortgage Calculator Works</h2>
-    <p>MortgageMasher uses the correct Canadian mortgage formula — semi-annual compounding as required by the Interest Act of Canada — to give you an accurate monthly payment. Simply enter your home price, down payment, interest rate and amortization period to instantly see your full mortgage picture.</p>
-    <div class="steps-grid">
-      <div class="step-card"><div class="step-number">01</div><div class="step-title">Enter Property &amp; Loan Details</div><div class="step-desc">Enter your home price and down payment — either as a dollar amount or percentage. The calculator immediately flags if CMHC insurance applies and enforces the 25-year maximum amortization for insured mortgages.</div></div>
-      <div class="step-card"><div class="step-number">02</div><div class="step-title">Set Your Rate &amp; Terms</div><div class="step-desc">Enter your interest rate and choose your amortization period and payment frequency. You can also add property tax, condo fees and home insurance to see your full monthly housing cost.</div></div>
-      <div class="step-card"><div class="step-number">03</div><div class="step-title">See Your Full Picture</div><div class="step-desc">Instantly see your payment amount, total interest over the life of the mortgage, CMHC premium if applicable, and a side-by-side amortization comparison across multiple time periods.</div></div>
-    </div>
-    <h3>Why Canadian Mortgage Math is Different</h3>
-    <p>Canadian mortgages are calculated differently than mortgages in the United States or most other countries. Under the Interest Act of Canada, mortgage interest must compound semi-annually — that is, only twice per year. In the US and many other countries, mortgages compound monthly (12 times per year).</p>
-    <p>This means that a US mortgage calculator will give you a slightly wrong answer for a Canadian mortgage — even if you enter the same interest rate. The effective monthly rate for a Canadian mortgage is derived by taking the semi-annual rate and converting it to a monthly equivalent, which produces a slightly different number than simply dividing the annual rate by 12.</p>
-    <p>MortgageMasher uses the correct Canadian formula throughout all calculations, ensuring your results accurately reflect what your actual lender will charge.</p>
-    <h3>Understanding Payment Frequency Options</h3>
-    <p><strong>Monthly:</strong> One payment per month, 12 payments per year. The standard option for most Canadian mortgages.</p>
-    <p><strong>Semi-Monthly:</strong> Two payments per month, 24 payments per year. Each payment is half the monthly amount. No interest savings over monthly — you're simply splitting the payment.</p>
-    <p><strong>Accelerated Bi-Weekly:</strong> A payment every two weeks, totalling 26 payments per year. Because 26 half-payments equals 13 full monthly payments, you effectively make one extra monthly payment per year. This can reduce a 25-year mortgage by approximately 3 years and save tens of thousands in interest — with only a modest increase in your regular payment.</p>
-    <p><strong>Weekly:</strong> 52 payments per year. Similar to accelerated bi-weekly in effect — you make the equivalent of slightly more than 12 monthly payments per year.</p>
-  </div>
-
-  <div class="section">
-    <h2>Canadian Mortgage Rules — CMHC Insurance Explained</h2>
-    <p>CMHC mortgage insurance (also called mortgage default insurance) is mandatory for any home purchase in Canada where the down payment is less than 20% of the purchase price. It is administered by Canada Mortgage and Housing Corporation (CMHC), Sagen, and Canada Guaranty.</p>
-    <p>It is important to understand that CMHC insurance protects the lender — not the borrower — in the event of mortgage default. Despite this, it benefits buyers by allowing them to purchase a home with as little as 5% down, which would otherwise be unavailable from most lenders without the insurance backing.</p>
-    <h3>2026 CMHC Premium Rates</h3>
-    <table class="cmhc-table">
-      <thead><tr><th>Down Payment</th><th>Loan-to-Value Ratio</th><th>CMHC Premium Rate</th><th>Example on $500,000</th></tr></thead>
-      <tbody>
-        <tr><td>5% – 9.99%</td><td>90.01% – 95%</td><td>4.00%</td><td>$19,000</td></tr>
-        <tr><td>10% – 14.99%</td><td>85.01% – 90%</td><td>3.10%</td><td>$13,950</td></tr>
-        <tr><td>15% – 19.99%</td><td>80.01% – 85%</td><td>2.80%</td><td>$11,900</td></tr>
-        <tr class="highlight-row"><td>20% or more</td><td>80% or less</td><td>No CMHC required</td><td>$0</td></tr>
-      </tbody>
-    </table>
-    <p style="font-size:0.72rem;color:var(--muted);margin-top:0.8rem;">The CMHC premium is added to your mortgage principal and paid off over the life of your amortization period. Provincial sales tax on the premium may also apply in some provinces and must be paid upfront.</p>
-    <h3>When CMHC Insurance is Not Available</h3>
-    <p>CMHC insurance is not available for homes priced at $1,000,000 or more — a 20% minimum down payment is required for all homes at this price point. Additionally, CMHC-insured mortgages are limited to a maximum 25-year amortization period. Conventional mortgages with 20% or more down can amortize over 30 years.</p>
-    <h3>The First Home Savings Account (FHSA)</h3>
-    <p>Introduced in 2023, the First Home Savings Account is one of the most powerful tools available to Canadians saving for their first home. Key features include:</p>
-    <ul>
-      <li>Annual contribution limit of $8,000, with a $40,000 lifetime maximum</li>
-      <li>Contributions are tax-deductible — like an RRSP</li>
-      <li>Qualifying withdrawals for a first home purchase are completely tax-free — like a TFSA</li>
-      <li>Unused contribution room carries forward to the following year</li>
-      <li>Can be combined with the Home Buyers' Plan (HBP) for additional RRSP withdrawals</li>
-    </ul>
-    <p>A first-time buyer maximizing their FHSA for 5 years could accumulate $40,000 in contributions plus investment growth, all tax-free at withdrawal. This can significantly reduce the mortgage required and may help reach the 20% down payment threshold to eliminate CMHC insurance.</p>
-  </div>
-
-  <div class="section">
-    <h2>Six Ways to Save Money on Your Canadian Mortgage</h2>
-    <p>Small decisions at the time of purchase can save tens of thousands of dollars over the life of your mortgage. These strategies have the biggest financial impact.</p>
-    <div class="tip-list">
-      <div class="tip-row"><div class="tip-row-icon">🎯</div><div class="tip-row-body"><div class="tip-row-title">Put 20% Down to Eliminate CMHC</div><div class="tip-row-text">Saving to the 20% down payment threshold eliminates mandatory CMHC mortgage insurance entirely. On a $600,000 home, the difference between 19% and 20% down is just $6,000 more in your down payment — but it saves you approximately $14,250 in CMHC premiums added to your mortgage. If you're close to 20%, it is almost always worth waiting to save that extra amount.</div></div></div>
-      <div class="tip-row"><div class="tip-row-icon">📅</div><div class="tip-row-body"><div class="tip-row-title">Choose Accelerated Bi-Weekly Payments</div><div class="tip-row-text">Switching from monthly to accelerated bi-weekly payments effectively adds one extra monthly payment per year. On a $500,000 mortgage at 5.25% over 25 years, accelerated bi-weekly payments can reduce your amortization by approximately 3 years and save over $30,000 in interest — with only a modest increase in your regular payment amount.</div></div></div>
-      <div class="tip-row"><div class="tip-row-icon">💳</div><div class="tip-row-body"><div class="tip-row-title">Make Annual Lump Sum Payments</div><div class="tip-row-text">Most Canadian mortgages allow annual lump sum prepayments of 10–20% of the original mortgage balance without penalty. Even one $5,000 lump sum payment in year one can save thousands in interest and shave months off your mortgage. Tax refunds, bonuses and inheritance are natural opportunities to make meaningful lump sum payments.</div></div></div>
-      <div class="tip-row"><div class="tip-row-icon">📉</div><div class="tip-row-body"><div class="tip-row-title">Choose a Shorter Amortization</div><div class="tip-row-text">Every year you reduce your amortization period saves significant interest. Choosing 20 years instead of 25 years on a $500,000 mortgage at 5.25% increases your monthly payment by approximately $350 but saves over $60,000 in total interest. If your budget can comfortably handle the higher payment, a shorter amortization is one of the most powerful wealth-building decisions you can make.</div></div></div>
-      <div class="tip-row"><div class="tip-row-icon">🔄</div><div class="tip-row-body"><div class="tip-row-title">Shop Aggressively at Renewal</div><div class="tip-row-text">Your mortgage is not locked to your current lender forever. At each renewal term (typically every 1–5 years) you are free to switch lenders without penalty. Rate differences of even 0.25% translate to thousands of dollars over a 5-year term. Start rate shopping at least 120 days before your renewal date. <a href="renewal-truth.html">Read our insider guide to renewals →</a></div></div></div>
-      <div class="tip-row"><div class="tip-row-icon">📊</div><div class="tip-row-body"><div class="tip-row-title">Pay Down High-Interest Debt First</div><div class="tip-row-text">Before increasing your mortgage down payment beyond 20%, consider whether you have other high-interest debt (credit cards at 20%+ or car loans at 7–10%). In most cases, paying off high-interest debt first delivers a higher guaranteed return than reducing a 5% mortgage. Use our Debt Payoff Calculator to see exactly which debts to tackle first.</div></div></div>
-    </div>
-  </div>
-
-  <div class="broker-section">
-    <h2>🤝 Get the Best Rate — Work With a Licensed Mortgage Broker</h2>
-    <p>MortgageMasher helps you understand your mortgage numbers. But when it comes to actually securing your mortgage, we strongly recommend working with a licensed mortgage broker rather than going directly to your bank.</p>
-    <p>Mortgage brokers are regulated professionals who are legally required to act in your best interest. They have access to rates and products from dozens of lenders — including banks, credit unions, monoline lenders and private lenders — that you cannot access directly on your own.</p>
-    <div class="broker-points">
-      <div class="broker-point"><strong>Access to More Lenders</strong>A broker compares rates from 20–50+ lenders simultaneously. Your bank only offers their own products. More competition means better rates for you.</div>
-      <div class="broker-point"><strong>Typically Free to You</strong>In most cases, mortgage brokers are paid by the lender — not by you. You receive professional advice and rate shopping at no direct cost.</div>
-      <div class="broker-point"><strong>Rate Savings Add Up</strong>Even a 0.25% better rate on a $600,000 mortgage saves approximately $18,000 over a 25-year amortization. A 0.5% savings doubles that.</div>
-      <div class="broker-point"><strong>Provincially Regulated</strong>Mortgage brokers in Canada are licensed and regulated provincially. Look for a broker registered with your provincial mortgage regulator for full consumer protection.</div>
-    </div>
-    <p class="broker-disclaimer">MortgageMasher does not recommend specific brokers or brokerage firms and does not receive compensation for this referral. This is general advice only — not financial advice. Please conduct your own due diligence when selecting a mortgage professional.</p>
-  </div>
-
-  <div class="section">
-    <h2>Frequently Asked Questions — Canadian Mortgages</h2>
-    <div class="faq-item"><div class="faq-q" onclick="toggleFaq(this)">What is CMHC mortgage insurance and do I need it?</div><div class="faq-a">CMHC mortgage insurance is mandatory for any home purchase in Canada where the down payment is less than 20% of the purchase price. The premium ranges from 2.8% to 4.0% of the mortgage amount and is added to your mortgage principal. It protects the lender in case of default — not the borrower. If your down payment is 20% or more, CMHC insurance is not required and you save the entire premium amount. For homes priced at $1,000,000 or more, CMHC insurance is not available at any down payment level.</div></div>
-    <div class="faq-item"><div class="faq-q" onclick="toggleFaq(this)">How is a Canadian mortgage calculated differently from a US mortgage?</div><div class="faq-a">Canadian mortgages compound interest semi-annually (twice per year) as required by the Interest Act of Canada. US mortgages compound monthly (12 times per year). This means using a standard US mortgage calculator for a Canadian mortgage will produce a slightly incorrect payment amount. MortgageMasher uses the correct Canadian semi-annual compounding formula, converting the semi-annual rate to an effective monthly rate before calculating your payment. This is the same formula your Canadian lender uses.</div></div>
-    <div class="faq-item"><div class="faq-q" onclick="toggleFaq(this)">What is the minimum down payment in Canada in 2026?</div><div class="faq-a">The minimum down payment in Canada depends on the purchase price. For homes priced at $500,000 or less, the minimum is 5%. For homes between $500,000 and $999,999, the minimum is 5% on the first $500,000 and 10% on the remaining amount. For homes priced at $1,000,000 or more, the minimum is 20% and CMHC mortgage insurance is not available. These rules apply to owner-occupied properties and primary residences — investment properties have different requirements.</div></div>
-    <div class="faq-item"><div class="faq-q" onclick="toggleFaq(this)">Is bi-weekly better than monthly mortgage payments?</div><div class="faq-a">Accelerated bi-weekly payments are significantly better than monthly payments for paying off your mortgage faster. With accelerated bi-weekly payments you make 26 half-payments per year — the equivalent of 13 full monthly payments instead of 12. This one extra payment per year can reduce a 25-year mortgage by approximately 3 years and save tens of thousands of dollars in interest. Standard bi-weekly payments (not accelerated) simply split the monthly payment in half and offer no additional benefit. Always choose accelerated bi-weekly over standard bi-weekly when offered the option.</div></div>
-    <div class="faq-item"><div class="faq-q" onclick="toggleFaq(this)">What is the Canadian mortgage stress test?</div><div class="faq-a">The mortgage stress test requires all borrowers at federally regulated lenders in Canada to qualify at the higher of their actual contract rate plus 2%, or 5.25% — whichever is greater. For example, if your mortgage rate is 5.25%, you must prove you can afford payments at 7.25%. If your rate is 3%, you must qualify at 5.25%. The stress test is designed to ensure borrowers can handle future interest rate increases. It effectively reduces your maximum qualifying mortgage amount compared to qualifying at your actual rate. Note: as of November 2024, borrowers doing a "straight switch" to a new lender at renewal (same balance and amortization) are generally no longer required to re-pass the stress test.</div></div>
-    <div class="faq-item"><div class="faq-q" onclick="toggleFaq(this)">What is the First Home Savings Account (FHSA)?</div><div class="faq-a">The FHSA is a registered savings account introduced in Canada in 2023 specifically for first-time home buyers. You can contribute up to $8,000 per year with a $40,000 lifetime maximum. Contributions are tax-deductible (reducing your taxable income like an RRSP), and qualifying withdrawals to purchase a first home are completely tax-free (like a TFSA). Unused contribution room carries forward one year. The FHSA can be used in combination with the Home Buyers' Plan for additional RRSP withdrawals, giving first-time buyers a powerful combination of tax advantages when saving for a home purchase.</div></div>
-    <div class="faq-item"><div class="faq-q" onclick="toggleFaq(this)">How do I get the best mortgage rate in Canada?</div><div class="faq-a">The most effective way to get the best mortgage rate is to work with a licensed mortgage broker. A broker simultaneously compares rates from dozens of lenders — including banks, credit unions, and monoline lenders — that you cannot access independently. Because brokers bring volume to lenders, they often secure rates below what an individual can negotiate directly. Beyond using a broker, factors that help secure the best rate include a strong credit score (720+), a stable employment history, a low debt-to-income ratio, and a down payment of 20% or more. Start rate shopping early — ideally 3-4 months before you need to close.</div></div>
-    <div class="faq-item"><div class="faq-q" onclick="toggleFaq(this)">What amortization period should I choose for my Canadian mortgage?</div><div class="faq-a">Choose the shortest amortization period where the monthly payment is comfortably within your budget — not the maximum period available. A 25-year amortization is the Canadian standard, but choosing 20 years can save tens of thousands in interest while increasing your monthly payment by roughly 15-20%. If you have an insured mortgage (under 20% down), 25 years is the maximum allowed. If you have a conventional mortgage with 20%+ down, 30-year amortization is available — but the additional interest cost is substantial and is generally only recommended when the lower payment is genuinely necessary for cash flow reasons.</div></div>
-  </div>
-
-  <div class="list-heading">More Free Tools from Sharpline</div>
-  <div class="tool-list">
-    <a href="https://rentbuy.tikdevapp.com/" class="tool-row external" target="_blank" rel="noopener"><div class="tool-row-icon">🏠</div><div class="tool-row-body"><div class="tool-row-name">Rent vs Buy Calculator</div><div class="tool-row-desc">Should you rent or buy? Compare the true long-term cost of both options.</div></div><div class="tool-row-link">Visit →</div></a>
-  </div>
-
-</div>
-
-<footer>
-  Sharpline · mortgagemasher.ca © 2026 &nbsp;·&nbsp;
-  <a href="about.html">About</a> &nbsp;·&nbsp;
-  <a href="privacy.html">Privacy Policy</a> &nbsp;·&nbsp;
-  <a href="contact.html">Contact</a> &nbsp;·&nbsp;
-  <a href="https://www.instagram.com/toolssharpline/" target="_blank" rel="noopener">📷 Instagram</a> &nbsp;·&nbsp;
-  <a href="https://ca.pinterest.com/09cldr3fi281mrfxxo6ojrxbxrmmk6/" target="_blank" rel="noopener">📌 Pinterest</a> &nbsp;·&nbsp;
-  Not financial advice · Results are estimates
 </footer>
-<nav><a href="index.html">🏠 Calculator</a><a href="amortization-guide.html">📖 Amortization Guide</a><a href="renewal-truth.html">🔑 Renewal Guide</a><a href="about.html">About</a><a href="privacy.html">Privacy Policy</a></nav>
-<div class="modal-overlay" id="emailModal">
-  <div class="modal">
-    <div class="modal-title"><button class="modal-close" onclick="closeEmailModal()">✕</button>Email Your Mortgage Summary</div>
-    <div><label>Recipient Email</label><input type="email" id="emailTo" placeholder="friend@example.com" /></div>
-    <div><label>Your Name (optional)</label><input type="text" id="emailFrom" placeholder="e.g. Sarah" /></div>
-    <button class="calc-btn" style="margin-bottom:0.6rem;margin-top:0.5rem;" onclick="sendEmail()">Send Results →</button>
-    <button class="btn-secondary" onclick="closeEmailModal()" style="margin-top:0.4rem;">Cancel</button>
-    <p class="modal-note">Opens your email app with your mortgage summary pre-filled and ready to send.</p>
-  </div>
-</div>
-<script>
-  var lastResults={};
-  function fmt(n){return 'CA$'+Math.round(Math.abs(n)).toLocaleString('en-CA');}
-  function fmtFull(n){return 'CA$'+Math.abs(n).toLocaleString('en-CA',{minimumFractionDigits:2,maximumFractionDigits:2});}
-  function toggleFaq(el){el.parentElement.classList.toggle('open');}
-  function syncDownPct(){var p=parseFloat(document.getElementById('homePrice').value)||0;var d=parseFloat(document.getElementById('downPayment').value)||0;if(p>0)document.getElementById('downPct').value=(d/p*100).toFixed(1);checkCMHC();}
-  function syncDownAmt(){var p=parseFloat(document.getElementById('homePrice').value)||0;var pct=parseFloat(document.getElementById('downPct').value)||0;document.getElementById('downPayment').value=Math.round(p*pct/100);checkCMHC();}
-  function checkCMHC(){var p=parseFloat(document.getElementById('homePrice').value)||0;var d=parseFloat(document.getElementById('downPayment').value)||0;var pct=p>0?(d/p*100):0;document.getElementById('cmhcNotice').style.display=(pct>0&&pct<20)?'block':'none';var a=document.getElementById('amortization');if(pct<20&&pct>0){if(parseInt(a.value)>25)a.value='25';Array.from(a.options).forEach(function(o){o.disabled=parseInt(o.value)>25;});}else{Array.from(a.options).forEach(function(o){o.disabled=false;});}}
-  function getCMHCRate(pct){if(pct>=20)return 0;if(pct>=15)return 0.028;if(pct>=10)return 0.031;if(pct>=5)return 0.04;return 0;}
-  function calculate(){
-    var homePrice=parseFloat(document.getElementById('homePrice').value)||0;
-    var downPayment=parseFloat(document.getElementById('downPayment').value)||0;
-    var annualRate=parseFloat(document.getElementById('rate').value)||0;
-    var amortYears=parseInt(document.getElementById('amortization').value)||25;
-    var freqPerYear=parseInt(document.getElementById('frequency').value)||12;
-    var propTax=parseFloat(document.getElementById('propTax').value)||0;
-    var condoFee=parseFloat(document.getElementById('condoFee').value)||0;
-    var homeIns=parseFloat(document.getElementById('insurance').value)||0;
-    if(homePrice<=0){alert('Please enter a home price.');return;}
-    if(downPayment>=homePrice){alert('Down payment must be less than the home price.');return;}
-    var downPct=downPayment/homePrice*100;
-    if(downPct<5){alert('Minimum down payment in Canada is 5%.');return;}
-    var cmhcRate=getCMHCRate(downPct);
-    var principal=homePrice-downPayment;
-    var cmhcAmount=principal*cmhcRate;
-    var totalPrincipal=principal+cmhcAmount;
-    var semiAnnualRate=annualRate/100/2;
-    var effectiveMonthly=Math.pow(1+semiAnnualRate,2/12)-1;
-    var effectivePeriodic;
-    if(freqPerYear===12)effectivePeriodic=effectiveMonthly;
-    else if(freqPerYear===24)effectivePeriodic=Math.pow(1+effectiveMonthly,1/2)-1;
-    else if(freqPerYear===26)effectivePeriodic=Math.pow(1+effectiveMonthly,12/26)-1;
-    else effectivePeriodic=Math.pow(1+effectiveMonthly,12/52)-1;
-    var periodicPayment;
-    if(annualRate===0)periodicPayment=totalPrincipal/amortYears/freqPerYear;
-    else periodicPayment=totalPrincipal*effectivePeriodic/(1-Math.pow(1+effectivePeriodic,-amortYears*freqPerYear));
-    var monthlyEquivalent=periodicPayment*freqPerYear/12;
-    var totalPayments=periodicPayment*amortYears*freqPerYear;
-    var totalInterest=totalPayments-totalPrincipal;
-    var monthlyHousing=monthlyEquivalent+(propTax/12)+condoFee+homeIns;
-    var freqLabel={12:'Monthly',24:'Semi-Monthly',26:'Bi-Weekly',52:'Weekly'}[freqPerYear];
-    lastResults={homePrice:homePrice,downPayment:downPayment,downPct:downPct,annualRate:annualRate,amortYears:amortYears,freqLabel:freqLabel,periodicPayment:periodicPayment,monthlyEquivalent:monthlyEquivalent,totalPrincipal:totalPrincipal,totalInterest:totalInterest,totalPayments:totalPayments,cmhcAmount:cmhcAmount,monthlyHousing:monthlyHousing};
-    function sCard(cls,delay,label,value,sub){return '<div class="s-card '+cls+'" style="animation-delay:'+delay+'"><div class="s-card-label">'+label+'</div><div class="s-card-value">'+value+'</div><div class="s-card-sub">'+sub+'</div></div>';}
-    document.getElementById('summaryCards').innerHTML=
-      sCard('highlight','0s',freqLabel+' Payment',fmtFull(periodicPayment),'Principal + interest only')+
-      sCard('','0.1s','Monthly Housing Cost',fmt(monthlyHousing)+'/mo','Incl. tax, insurance, fees')+
-      sCard('gold','0.2s','Total Interest Paid',fmt(totalInterest),'Over '+amortYears+' years')+
-      sCard('blue','0.3s','Total Cost of Home',fmt(totalPayments+downPayment),'Including down payment');
-    var total3=totalPrincipal+totalInterest+cmhcAmount;
-    var pPct=(principal/total3*100).toFixed(1);
-    var iPct=(totalInterest/total3*100).toFixed(1);
-    var cPct=(cmhcAmount/total3*100).toFixed(1);
-    setTimeout(function(){document.getElementById('barPrincipal').style.width=pPct+'%';document.getElementById('barInterest').style.width=iPct+'%';document.getElementById('barCmhc').style.width=(cmhcAmount>0?cPct:'0')+'%';},100);
-    function legendItem(cls,label,value,pct){return '<div class="legend-item"><div class="legend-dot '+cls+'"></div><span class="legend-label">'+label+'</span><span class="legend-value">'+value+'</span><span class="legend-pct">&nbsp;('+pct+')</span></div>';}
-    document.getElementById('stackLegend').innerHTML=legendItem('principal','Principal',fmt(principal),pPct+'%')+legendItem('interest','Total Interest',fmt(totalInterest),iPct+'%')+(cmhcAmount>0?legendItem('cmhc','CMHC Insurance',fmt(cmhcAmount),cPct+'%'):'');
-    var compHTML='';
-    [15,20,25,30].forEach(function(yrs){
-      if(downPct<20&&yrs>25)return;
-      var pp,ti;
-      if(yrs===amortYears){pp=periodicPayment;ti=totalInterest;}
-      else{var pts=yrs*freqPerYear;if(annualRate===0)pp=totalPrincipal/pts;else pp=totalPrincipal*effectivePeriodic/(1-Math.pow(1+effectivePeriodic,-pts));ti=pp*pts-totalPrincipal;}
-      var saving=yrs<amortYears?'<div class="comp-saving">Save '+fmt(totalInterest-ti)+'</div>':'';
-      compHTML+='<div class="comp-card'+(yrs===amortYears?' active':'')+'"><div class="comp-period">'+yrs+' yrs</div><div class="comp-payment">'+fmtFull(pp*freqPerYear/12)+'<span style="font-size:0.6rem;">/mo</span></div><div class="comp-interest">'+fmt(ti)+' interest</div>'+saving+'</div>';
-    });
-    document.getElementById('compGrid').innerHTML=compHTML;
-    var cmhcPanel=document.getElementById('cmhcPanel');
-    if(cmhcAmount>0){
-      cmhcPanel.style.display='block';
-      document.getElementById('cmhcGrid').innerHTML='<div class="cmhc-item"><div class="cmhc-item-label">Down Payment</div><div class="cmhc-item-value">'+downPct.toFixed(1)+'%</div></div><div class="cmhc-item"><div class="cmhc-item-label">Premium Rate</div><div class="cmhc-item-value">'+(cmhcRate*100).toFixed(1)+'%</div></div><div class="cmhc-item"><div class="cmhc-item-label">CMHC Premium</div><div class="cmhc-item-value">'+fmt(cmhcAmount)+'</div></div>';
-      document.getElementById('cmhcNote').innerHTML='CMHC insurance is required for down payments between 5% and 19.99%. The premium of <strong>'+fmt(cmhcAmount)+'</strong> is added to your mortgage principal. Increase your down payment to 20% to eliminate this cost entirely.';
-    }else{cmhcPanel.style.display='none';}
-    var tip='';
-    if(downPct<10)tip='💡 <strong>CMHC tip:</strong> Increasing to 10% down reduces your premium from 4.00% to 3.10%, saving '+fmt(principal*0.009)+' in insurance costs with a small additional down payment.';
-    else if(downPct<20)tip='🏠 <strong>Almost CMHC-free:</strong> '+fmt(homePrice*0.20-downPayment)+' more down reaches 20% and eliminates the '+fmt(cmhcAmount)+' CMHC premium entirely.';
-    else if(totalInterest>totalPrincipal)tip='📊 <strong>Consider a shorter amortization:</strong> Over '+amortYears+' years you will pay more in interest ('+fmt(totalInterest)+') than your original mortgage amount ('+fmt(principal)+'). A shorter term could save tens of thousands.';
-    else tip='✅ <strong>Strong position:</strong> With a '+downPct.toFixed(0)+'% down payment and no CMHC insurance you are starting with solid equity. Consider accelerated bi-weekly payments to pay off your mortgage years sooner.';
-    document.getElementById('tipBox').innerHTML=tip;
-    var resultsEl=document.getElementById('results');resultsEl.classList.add('visible');resultsEl.scrollIntoView({behavior:'smooth',block:'nearest'});
-  }
-  function openEmailModal(){document.getElementById('emailModal').classList.add('open');}
-  function closeEmailModal(){document.getElementById('emailModal').classList.remove('open');}
-  function sendEmail(){
-    var to=document.getElementById('emailTo').value.trim();
-    var from=document.getElementById('emailFrom').value.trim();
-    var r=lastResults;
-    if(!to){alert('Please enter a recipient email address.');return;}
-    var greeting=from?from+' has shared their mortgage calculation with you.':'Here is my mortgage summary:';
-    var subject=encodeURIComponent('My Mortgage Calculation — MortgageMasher.ca');
-    var body=encodeURIComponent(greeting+'\n\nMORTGAGE SUMMARY\n\nHome Price: CA$'+Math.round(r.homePrice).toLocaleString('en-CA')+'\nDown Payment: CA$'+Math.round(r.downPayment).toLocaleString('en-CA')+' ('+r.downPct.toFixed(1)+'%)\nMortgage Principal: CA$'+Math.round(r.totalPrincipal).toLocaleString('en-CA')+'\nInterest Rate: '+r.annualRate+'%\nAmortization: '+r.amortYears+' years\n\n'+r.freqLabel+' Payment: CA$'+r.periodicPayment.toLocaleString('en-CA',{minimumFractionDigits:2,maximumFractionDigits:2})+'\nTotal Interest: CA$'+Math.round(r.totalInterest).toLocaleString('en-CA')+'\n'+(r.cmhcAmount>0?'CMHC Insurance: CA$'+Math.round(r.cmhcAmount).toLocaleString('en-CA')+'\n':'')+'\nhttps://mortgagemasher.ca\nNot financial advice. Consult a licensed mortgage broker for actual rates and qualification.');
-    window.location.href='mailto:'+to+'?subject='+subject+'&body='+body;closeEmailModal();
-  }
-  document.addEventListener('keydown',function(e){if(e.key==='Escape')closeEmailModal();});
-  window.addEventListener('load',function(){checkCMHC();calculate();});
-</script>
+<script src="js/site.js"></script>
 </body>
 </html>
