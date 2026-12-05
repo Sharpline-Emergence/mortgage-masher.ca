@@ -28,17 +28,17 @@ window.LENDERS = [
     placeholder: true
   },
   {
-    name: "Lender partner #2",
+    name: "Ratehub.ca",
     type: "Rate comparison",
-    bestFor: ["buying", "renewing", "refinancing"],
+    bestFor: ["buying", "first-time", "renewing", "refinancing"],
     highlights: [
-      "Add 2–4 points about what this partner does well",
-      "Example: compares many lenders at once"
+      "Compares rates from many Canadian lenders and brokers in one place",
+      "Free to use, with rates for fixed and variable terms",
+      "Handy for checking your renewal offer against the market"
     ],
-    note: "",
-    url: "",
-    cta: "Compare rates",
-    placeholder: true
+    note: "A good first stop to see where the market is before you talk to any one lender.",
+    url: "https://www.ratehub.ca/mortgages?aff_id=1124",
+    cta: "Compare rates on Ratehub"
   },
   {
     name: "Lender partner #3",
