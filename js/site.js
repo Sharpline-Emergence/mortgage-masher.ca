@@ -85,7 +85,7 @@
       pay=rate===0?principal/(years*n):principal*rp/(1-Math.pow(1+rp,-years*n));
       totalInt=pay*years*n-principal;
     }
-    show({pay:pay,label:LBL[freq],loan:loan,prem:prem,principal:principal,totalInt:totalInt,payoffYears:payoffYears});
+    show({pay:pay,label:LBL[freq],down:down,downPct:pct,loan:loan,prem:prem,principal:principal,totalInt:totalInt,payoffYears:payoffYears});
     var msg;
     if(insured&&years>25)msg='30-year amortization on an insured mortgage is only available to first-time buyers and buyers of newly built homes. Includes the 0.20% premium surcharge.';
     else if(insured)msg='Under 20% down, mortgage default insurance applies. The '+(premRate*100).toFixed(2)+'% premium ('+money(prem)+') is added to your mortgage.';
@@ -97,6 +97,7 @@
   function show(r){
     document.getElementById('outPay').textContent=r?money(r.pay,true):'—';
     document.getElementById('outLabel').textContent=r?r.label+' payment':'Payment';
+    document.getElementById('outDown').textContent=r?money(r.down)+' ('+r.downPct.toFixed(1).replace(/\.0$/,'')+'%)':'—';
     document.getElementById('outLoan').textContent=r?money(r.loan):'—';
     document.getElementById('outPrem').textContent=r?money(r.prem):'—';
     document.getElementById('outPrincipal').textContent=r?money(r.principal):'—';
