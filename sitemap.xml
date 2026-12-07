@@ -1,7 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://mortgagemasher.ca/</loc><lastmod>2026-12-05</lastmod><priority>1.0</priority></url>
-  <url><loc>https://mortgagemasher.ca/amortization-guide.html</loc><lastmod>2026-12-05</lastmod><priority>0.6</priority></url>
+  <url><loc>https://mortgagemasher.ca/articles/</loc><lastmod>2026-12-07</lastmod><priority>0.7</priority></url>
+  <url><loc>https://mortgagemasher.ca/articles/mortgage-broker-vs-bank.html</loc><lastmod>2026-12-07</lastmod><priority>0.7</priority></url>
+  <url><loc>https://mortgagemasher.ca/amortization-guide.html</loc><lastmod>2026-12-07</lastmod><priority>0.6</priority></url>
   <url><loc>https://mortgagemasher.ca/about.html</loc><lastmod>2026-12-05</lastmod><priority>0.5</priority></url>
   <url><loc>https://mortgagemasher.ca/disclosure.html</loc><lastmod>2026-12-05</lastmod><priority>0.4</priority></url>
   <url><loc>https://mortgagemasher.ca/contact.html</loc><lastmod>2026-12-05</lastmod><priority>0.3</priority></url>

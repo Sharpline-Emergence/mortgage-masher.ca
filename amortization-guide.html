@@ -1,296 +1,211 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-CA">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>How to Calculate Mortgage Amortization: Canadian Guide for First-Time Buyers</title>
-<meta name="description" content="Learn how to calculate mortgage amortization step-by-step in Canada. Understand payment breakdown, amortization schedules, CMHC insurance, and use our free calculator.">
-<meta name="keywords" content="mortgage amortization Canada, how to calculate amortization, amortization schedule, mortgage payment calculator Canada, CMHC insurance">
-<meta name="author" content="P. Beal, Financial Planning Professional">
+<title>How Mortgage Amortization Works in Canada (With Real Numbers) | MortgageMasher.ca</title>
+<meta name="description" content="How Canadian mortgage amortization works: where each payment goes, semi-annual compounding, 15 vs 25 vs 30 years, prepayments and CMHC insurance, with worked examples.">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="https://mortgagemasher.ca/amortization-guide.html">
-<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Mono:wght@300;400;500&display=swap" rel="stylesheet">
-<style>
-  :root{
-    --ink:#0f1a0f;--paper:#f5f0e8;--sage:#4a7c59;--sage-light:#7aaa8a;--sage-pale:#d4e8da;
-    --gold:#c8922a;--cream:#faf7f0;--muted:#8a8a7a;--border:#e4ddca;
-    --radius-lg:18px;--radius:12px;--radius-sm:8px;
-    --shadow-xs:0 1px 2px rgba(15,26,15,0.05);
-    --shadow-sm:0 2px 8px rgba(15,26,15,0.06),0 1px 2px rgba(15,26,15,0.04);
-    --shadow-gold:0 8px 24px rgba(200,146,42,0.18);
-    --hairline:1px solid rgba(15,26,15,0.07);
-  }
-  *{margin:0;padding:0;box-sizing:border-box;}
-  body{background:var(--paper);color:var(--ink);font-family:'DM Mono',monospace;min-height:100vh;padding-bottom:5.5rem;}
-  header{padding:2.5rem 3rem 1.5rem;display:flex;align-items:baseline;gap:1rem;position:relative;}
-  header::after{content:'';position:absolute;left:0;right:0;bottom:0;height:1px;background:linear-gradient(90deg,transparent,var(--border) 15%,var(--border) 85%,transparent);}
-  .logo{font-family:'DM Serif Display',serif;font-size:1.8rem;color:var(--sage);letter-spacing:-0.02em;}
-  .logo span{color:var(--gold);}
-  .tagline{font-size:0.7rem;color:var(--muted);letter-spacing:0.15em;text-transform:uppercase;}
-  nav{position:fixed;bottom:0;left:0;right:0;padding:0.8rem 3rem;background:var(--cream);display:flex;gap:1.5rem;font-size:0.72rem;z-index:99;justify-content:center;box-shadow:0 -8px 24px rgba(15,26,15,0.08);border-top:var(--hairline);}
-  nav a{color:var(--sage);text-decoration:none;letter-spacing:0.08em;text-transform:uppercase;transition:color 0.2s;}
-  nav a:hover{color:var(--gold);}
-  .content-wrap{max-width:860px;margin:2rem auto;padding:0 2rem;}
-  .article-header{margin-bottom:2rem;}
-  .article-meta{font-size:0.7rem;color:var(--muted);letter-spacing:0.08em;text-transform:uppercase;margin-bottom:1rem;}
-  h1{font-family:'DM Serif Display',serif;font-size:2.1rem;color:var(--ink);margin-bottom:1rem;line-height:1.3;letter-spacing:-0.01em;}
-  h2{font-family:'DM Serif Display',serif;font-size:1.4rem;color:var(--ink);margin:2.4rem 0 1rem;padding-bottom:0.6rem;border-bottom:var(--hairline);}
-  h3{font-family:'DM Serif Display',serif;font-size:1.1rem;color:var(--sage);margin:1.6rem 0 0.8rem;}
-  p{font-size:0.85rem;line-height:2;color:var(--ink);margin-bottom:1rem;}
-  strong{font-weight:500;color:var(--ink);}
-  ul{margin:0 0 1rem 1.5rem;}
-  ul li{font-size:0.85rem;line-height:2;color:var(--ink);margin-bottom:0.5rem;}
-  a.inline{color:var(--sage);font-weight:bold;text-decoration:none;border-bottom:1px solid var(--sage-pale);}
-  a.inline:hover{border-color:var(--sage);}
-
-  table{width:100%;border-collapse:collapse;margin:1.6rem 0;font-size:0.8rem;border-radius:var(--radius-sm);overflow:hidden;box-shadow:var(--shadow-xs);}
-  th{text-align:left;padding:0.75rem 0.9rem;background:var(--cream);border-bottom:2px solid var(--border);font-size:0.65rem;letter-spacing:0.1em;text-transform:uppercase;color:var(--muted);font-weight:500;}
-  td{padding:0.75rem 0.9rem;border-bottom:1px solid var(--border);background:var(--cream);color:var(--ink);}
-  tr:last-child td{border-bottom:none;}
-
-  .tip-box{background:var(--sage-pale);border-left:3px solid var(--sage);padding:1rem 1.2rem;border-radius:0 var(--radius-sm) var(--radius-sm) 0;font-size:0.8rem;color:var(--sage);line-height:1.8;margin:1.6rem 0;}
-  .tip-box strong{color:var(--ink);}
-
-  .cta-box{background:linear-gradient(135deg,var(--gold),#b07820);color:white;padding:2.2rem;border-radius:var(--radius);text-align:center;margin:2.4rem 0;box-shadow:var(--shadow-gold);}
-  .cta-box h3{color:white;margin-top:0;}
-  .cta-box p{color:rgba(255,255,255,0.9);margin-bottom:0.5rem;}
-  .cta-btn{display:inline-block;background:white;color:var(--gold);padding:0.85rem 2rem;text-decoration:none;border-radius:100px;font-weight:500;margin-top:1rem;transition:transform 0.15s;}
-  .cta-btn:hover{transform:translateY(-1px);}
-
-  footer{text-align:center;padding:1.8rem 2rem 1.5rem;font-size:0.65rem;color:var(--muted);letter-spacing:0.08em;border-top:var(--hairline);margin-top:2rem;line-height:2;}
-  footer a{color:var(--sage);text-decoration:none;}
-  footer a:hover{color:var(--gold);}
-  @media(max-width:640px){header{padding:1.5rem;flex-direction:column;gap:0.3rem;}h1{font-size:1.6rem;}h2{font-size:1.2rem;}nav{padding:0.8rem 1rem;gap:0.8rem;font-size:0.65rem;}}
-</style>
+<meta property="og:title" content="How mortgage amortization works in Canada">
+<meta property="og:description" content="Where each payment goes, why Canadian mortgages compound differently, and what a longer amortization really costs.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://mortgagemasher.ca/amortization-guide.html">
+<link rel="icon" href="img/flag-ca.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Fraunces:ital,opsz,wght@0,9..144,600;1,9..144,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/site.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "How mortgage amortization works in Canada",
+  "description": "Where each payment goes, semi-annual compounding, amortization length, prepayments and CMHC insurance, with worked Canadian examples.",
+  "datePublished": "2026-06-01",
+  "dateModified": "2026-12-07",
+  "author": {"@type": "Person", "name": "P. Beal"},
+  "publisher": {"@type": "Organization", "name": "MortgageMasher.ca"},
+  "mainEntityOfPage": "https://mortgagemasher.ca/amortization-guide.html",
+  "inLanguage": "en-CA"
+}
+</script>
 </head>
 <body>
-
-<header>
-  <div class="logo">Sharpline<span>.</span></div>
-  <div class="tagline">Canadian Mortgage Amortization Guide | mortgagemasher.ca</div>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="index.html">MortgageMasher<span>.ca</span><img class="flag" src="img/flag-ca.svg" alt="Canadian flag" width="20" height="10"></a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="mainNav">Menu</button>
+    <nav class="main-nav" id="mainNav">
+      <a href="index.html#calculator">Calculator</a>
+      <a href="index.html#checklist">Before you sign</a>
+      <a href="articles/index.html" aria-current="page">Articles</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+      <a class="btn btn-sm" href="index.html#lenders">Compare lenders</a>
+    </nav>
+  </div>
 </header>
 
-<div class="content-wrap">
-  <div class="article-header">
-    <div class="article-meta">By P. Beal, Financial Planning Professional · Published June 2026 · 8-minute read</div>
-    <h1>How to Calculate Mortgage Amortization in Canada: Complete Guide for First-Time Homebuyers</h1>
+<main>
+<section class="page-hero">
+  <div class="wrap narrow">
+    <p class="crumbs"><a href="index.html">Home</a> / <a href="articles/index.html">Articles</a></p>
+    <span class="eyebrow">Mortgage basics</span>
+    <h1>How mortgage amortization works in Canada</h1>
+    <p>Where each payment really goes, why Canadian mortgages are calculated differently from American ones, and what a longer amortization costs you, with real numbers.</p>
+    <div class="article-meta">
+      <span>By <strong>P. Beal</strong>, 28 years in banking &amp; financial planning</span>
+      <span>Updated December 7, 2026</span>
+      <span>8 min read</span>
+    </div>
   </div>
+</section>
 
-  <p><strong>Quick answer:</strong> Mortgage amortization is the process of paying off your home loan through regular monthly payments over a set period (typically 25 years in Canada). Each payment covers interest charges first, then the remaining amount reduces your principal balance. You can calculate monthly payments using a formula or our <a href="https://mortgagemasher.ca" class="inline">free Canadian mortgage amortization calculator</a>.</p>
+<article class="prose">
+  <div class="wrap narrow">
 
-  <p>When you're buying your first home in Canada, understanding how your mortgage payment is broken down can feel overwhelming. You'll hear terms like "amortization," "principal," and "interest"—but what does it actually mean for your monthly budget?</p>
+    <div class="takeaways">
+      <h2>The short version</h2>
+      <ul>
+        <li>Amortization is how long it would take to pay off the whole mortgage. Your term is how long your current rate and contract last, usually five years.</li>
+        <li>Early on, most of each payment is interest. In our example, about two-thirds of the first year's payments go to interest.</li>
+        <li>Canadian fixed-rate mortgages compound semi-annually, not monthly, so American calculators and formulas overstate your payment.</li>
+        <li>A shorter amortization, a lower rate or small extra payments each save tens of thousands of dollars.</li>
+      </ul>
+    </div>
 
-  <p>Here's the reality: most first-time Canadian homebuyers don't understand where their monthly payment goes. They assume it all goes toward building home equity. But that's not how it works. In the early years, <em>most</em> of your payment covers interest, not the house itself.</p>
+    <h2>Amortization vs. term: the Canadian difference</h2>
+    <p><strong>Amortization</strong> is the total time it would take to pay the mortgage to zero if nothing changed: often 25 years. It sets the size of your payment.</p>
+    <p><strong>The term</strong> is how long your current contract, rate and conditions last: commonly one to five years. At the end of each term, you renew, often at a different rate, and often with the chance to switch lenders.</p>
+    <p>So a "25-year mortgage" in Canada is really five or so back-to-back contracts. Any amortization schedule is an estimate, because the rate will almost certainly change at renewal.</p>
 
-  <p>This guide walks you through exactly how mortgage amortization works in Canada, shows you the math behind it, and explains why it matters for your financial planning. By the end, you'll understand your mortgage better than 90% of Canadian homeowners.</p>
+    <h2>Where your payment goes</h2>
+    <p>Each payment is split in two:</p>
+    <ul>
+      <li><strong>Interest:</strong> what the lender charges on the balance you still owe.</li>
+      <li><strong>Principal:</strong> whatever is left over, which pays down the loan.</li>
+    </ul>
+    <p>Because interest is charged on the remaining balance, it's largest at the start. As the balance shrinks, more of the same payment goes to principal.</p>
+    <p>Here's a <strong>$400,000 mortgage at 4.5% over 25 years</strong>, with monthly payments of <strong>$2,214</strong>:</p>
 
-  <h2>What Is Mortgage Amortization in Canada?</h2>
+    <div class="table-wrap">
+      <table class="compare-table">
+        <thead>
+          <tr><th scope="col">Payment</th><th scope="col">Interest</th><th scope="col">Principal</th><th scope="col">Balance left</th></tr>
+        </thead>
+        <tbody>
+          <tr><th scope="row">Month 1</th><td>$1,486</td><td>$728</td><td>$399,272</td></tr>
+          <tr><th scope="row">Month 12</th><td>$1,456</td><td>$758</td><td>$391,086</td></tr>
+          <tr><th scope="row">Month 60 (5 years)</th><td>$1,308</td><td>$906</td><td>$351,186</td></tr>
+          <tr><th scope="row">Month 150 (12½ years)</th><td>$949</td><td>$1,265</td><td>$254,235</td></tr>
+          <tr><th scope="row">Month 300 (25 years)</th><td>$8</td><td>$2,206</td><td>$0</td></tr>
+        </tbody>
+      </table>
+    </div>
 
-  <p>Amortization is simply the process of paying off a debt (your mortgage) through a series of fixed payments over time. In Canada, the standard amortization period is 25 years, though you can choose periods of 15, 20, or 30 years.</p>
+    <p>If the rate stayed at 4.5% the whole way, you'd pay about <strong>$664,000</strong> in total, of which roughly <strong>$264,000 is interest</strong>.</p>
 
-  <p>Every month, you make a payment. That payment is split into two parts:</p>
+    <div class="callout">
+      <p class="label">From the other side of the desk</p>
+      <p>After your first five-year term, you'll have paid about $84,000 in interest but only about $49,000 off the loan. That's why renewal is the moment to shop hard.</p>
+    </div>
 
-  <ul>
-    <li><strong>Interest:</strong> This is what the lender charges you for borrowing money. It's calculated as a percentage of your remaining loan balance.</li>
-    <li><strong>Principal:</strong> This is the actual amount applied to paying down the house price. It's your payment minus the interest portion.</li>
-  </ul>
+    <h2>Why Canadian mortgages compound differently</h2>
+    <p>Under Canada's <em>Interest Act</em>, fixed-rate mortgage interest must be calculated yearly or half-yearly, and lenders use half-yearly: it compounds <strong>semi-annually</strong> (twice a year), not monthly. That makes the effective monthly rate slightly lower than simply dividing the annual rate by 12.</p>
+    <p>The monthly rate a Canadian lender uses works out to:</p>
+    <p><strong>Monthly rate = (1 + annual rate ÷ 2)<sup>2/12</sup> − 1</strong></p>
+    <p>At 4.5%, that's about 0.3715% a month, not the 0.375% you'd get from 4.5 ÷ 12. The payment formula is then the standard one:</p>
+    <p><strong>Payment = P × r ÷ (1 − (1 + r)<sup>−n</sup>)</strong>, where P is the amount borrowed, r is the monthly rate above, and n is the number of payments (25 years = 300).</p>
+    <p>The difference looks tiny, but many online calculators are built for the US and divide by 12. Our <a href="index.html#calculator">calculator</a> uses the Canadian method. Variable-rate mortgages can be calculated differently, so check your own mortgage documents.</p>
 
-  <p>Here's the key insight: in your first payment, <em>most</em> of your money goes to interest. By your final payment 25 years later, <em>most</em> of your money goes to principal. This shift happens gradually over the life of the loan—and understanding this is crucial for planning your finances.</p>
+    <h2>How the length of your amortization changes the cost</h2>
+    <p>The same $400,000 at 4.5%, if the rate never changed:</p>
 
-  <p>For example, on a typical $500,000 Canadian mortgage at 5.5% interest over 25 years:</p>
+    <div class="table-wrap">
+      <table class="compare-table">
+        <thead>
+          <tr><th scope="col">Amortization</th><th scope="col">Monthly payment</th><th scope="col">Total interest</th><th scope="col">Total paid</th></tr>
+        </thead>
+        <tbody>
+          <tr><th scope="row">15 years</th><td>$3,051</td><td>$149,265</td><td>$549,265</td></tr>
+          <tr><th scope="row">20 years</th><td>$2,522</td><td>$205,189</td><td>$605,189</td></tr>
+          <tr><th scope="row">25 years</th><td>$2,214</td><td>$264,168</td><td>$664,168</td></tr>
+          <tr><th scope="row">30 years</th><td>$2,017</td><td>$326,070</td><td>$726,070</td></tr>
+        </tbody>
+      </table>
+    </div>
 
-  <ul>
-    <li><strong>Payment 1:</strong> Interest = $2,291 | Principal = $803</li>
-    <li><strong>Payment 300 (25 years):</strong> Interest = $75 | Principal = $3,019</li>
-  </ul>
+    <p>Going from 25 to 30 years lowers the payment by about <strong>$197 a month</strong>, but adds about <strong>$62,000 in interest</strong>. Going from 25 to 20 years costs about $308 more a month and saves about $59,000.</p>
+    <p>Which amortizations you can choose depends on your down payment. With less than 20% down (an insured mortgage), the maximum is generally 25 years, with 30 years allowed for first-time buyers and buyers of newly built homes. With 20% or more down, many lenders offer up to 30 years. Ask your lender what applies to you.</p>
+    <p>A sensible middle path: take the longer amortization for flexibility, then use prepayments to pay it off faster when you can. You keep the lower required payment as a safety net if money gets tight.</p>
 
-  <p>Notice the massive difference? Early payments barely touch the principal balance. This is why <a href="https://mortgagemasher.ca" class="inline">making accelerated payments</a> in the early years can shave years off your mortgage.</p>
+    <h2>Three things that save the most interest</h2>
 
-  <h2>The Canadian Mortgage Amortization Formula</h2>
+    <h3>1. Your rate</h3>
+    <p>On our example, a rate of 5.0% instead of 4.5% costs about <strong>$113 more a month</strong> and roughly <strong>$34,000 more interest</strong> over 25 years. That's why it pays to compare lenders, at purchase and at every renewal.</p>
 
-  <p>If you're curious about the actual math, here's the formula Canadian lenders use to calculate your monthly payment:</p>
+    <h3>2. Small extra payments</h3>
+    <p>Adding just <strong>$100 a month</strong> to the $2,214 payment pays the mortgage off about <strong>22 months sooner</strong> and saves about <strong>$22,800 in interest</strong>. Most mortgages let you prepay a set amount each year without a penalty, often 10% to 20% of the original balance. Check your limit before you sign.</p>
 
-  <p><strong>M = P × [r(1 + r)^n] / [(1 + r)^n – 1]</strong></p>
+    <h3>3. Mortgage default insurance (CMHC)</h3>
+    <p>With less than 20% down, your mortgage must be insured, and the premium is usually added to the loan. On a $500,000 home with 10% down, the premium is 3.10% of the $450,000 mortgage: <strong>$13,950</strong>. Because it's borrowed, you pay interest on it too. At 4.5% over 25 years, it adds about $77 a month and costs about <strong>$23,000</strong> in total, premium plus interest.</p>
+    <p>That doesn't mean you should always wait for 20% down. Prices and rents change while you save. But do run both scenarios before you decide.</p>
 
-  <p><strong>Where:</strong></p>
+    <h2>Common mistakes</h2>
+    <ul>
+      <li><strong>Using an American calculator.</strong> It will show a payment that's a little too high for a Canadian fixed-rate mortgage.</li>
+      <li><strong>Treating the 25-year schedule as fixed.</strong> Your rate will change at each renewal. Re-run your numbers every time.</li>
+      <li><strong>Choosing the longest amortization and never prepaying.</strong> The lower payment is useful as a cushion, but only if you use the room to pay extra when you can.</li>
+      <li><strong>Signing the renewal letter without comparing.</strong> It's your lender's first offer, not its best one. See <a href="articles/mortgage-broker-vs-bank.html">why a brokerage can beat your bank</a>.</li>
+    </ul>
 
-  <ul>
-    <li><strong>M</strong> = Monthly payment (in CAD)</li>
-    <li><strong>P</strong> = Principal loan amount</li>
-    <li><strong>r</strong> = Monthly interest rate (annual rate ÷ 12)</li>
-    <li><strong>n</strong> = Total number of payments (years × 12)</li>
-  </ul>
+    <div class="cta-box">
+      <h2>Run your own numbers</h2>
+      <p>Our calculator uses Canadian semi-annual compounding and adds the default insurance premium for you, so you can compare down payments, rates and amortizations side by side.</p>
+      <div class="hero-actions">
+        <a class="btn" href="index.html#calculator">Open the calculator →</a>
+        <a class="btn btn-ghost" href="index.html#lenders">Compare lenders</a>
+      </div>
+    </div>
 
-  <p>Yes, it looks complicated. No, you don't need to memorize it. Spreadsheets and calculators handle this instantly. But understanding what each variable does helps you see why certain factors matter so much.</p>
-
-  <p>Notice that small changes in <strong>r</strong> (the interest rate) create massive changes in <strong>M</strong> (your monthly payment). A 0.5% difference in interest rate can mean hundreds of dollars per month. This is why locking in the best mortgage rate in Canada matters so much—especially given recent rate volatility.</p>
-
-  <h2>Step-by-Step: How to Calculate Your Canadian Amortization Schedule</h2>
-
-  <p>Let's walk through a real example using typical Canadian mortgage rates. This will show you exactly how the process works.</p>
-
-  <h3>Step 1: Gather Your Information</h3>
-
-  <p>Before you calculate anything, you need three numbers:</p>
-
-  <ul>
-    <li><strong>Loan Amount (Principal):</strong> The total amount borrowed. If you're buying a $500,000 home with a 20% down payment ($100,000), your principal is $400,000. If your down payment is less than 20%, CMHC insurance gets added to this amount.</li>
-    <li><strong>Interest Rate:</strong> The annual interest rate from your lender. Current Canadian rates (2026) range from 4.5% to 6.5% depending on term and market conditions. Let's assume 5.5%.</li>
-    <li><strong>Amortization Period:</strong> How many years you'll pay off the loan. Standard in Canada is 25 years, but you can choose 15, 20, or 30 years.</li>
-  </ul>
-
-  <h3>Step 2: Convert Annual Rate to Monthly Rate</h3>
-
-  <p>Mortgage payments are monthly, so you need the monthly interest rate:</p>
-
-  <p><strong>Monthly Interest Rate = Annual Rate ÷ 12</strong></p>
-
-  <p>Example: 5.5% ÷ 12 = 0.458333% per month (or 0.00458333 in decimal form)</p>
-
-  <h3>Step 3: Calculate Your Monthly Payment</h3>
-
-  <p>Using the formula from earlier, with a typical Canadian example:</p>
-
-  <p><strong>Loan Amount:</strong> $400,000 CAD<br>
-  <strong>Annual Interest Rate:</strong> 5.5% (monthly = 0.458333%)<br>
-  <strong>Amortization:</strong> 25 years (300 months)<br>
-  <strong>Result: Monthly Payment = $3,094 CAD</strong></p>
-
-  <p>This covers principal + interest only. Property taxes, home insurance, and condo fees (if applicable) are separate and added to your full housing cost.</p>
-
-  <h3>Step 4: Build Your Amortization Schedule</h3>
-
-  <p>Now comes the fun part—watching the breakdown of where each payment goes. Here's the first 12 months of our example:</p>
-
-  <table>
-    <thead>
-      <tr>
-        <th>Month</th>
-        <th>Payment</th>
-        <th>Interest</th>
-        <th>Principal</th>
-        <th>Balance</th>
-      </tr>
-    </thead>
-    <tbody>
-      <tr><td>1</td><td>$3,094</td><td>$1,833</td><td>$1,261</td><td>$398,739</td></tr>
-      <tr><td>2</td><td>$3,094</td><td>$1,825</td><td>$1,269</td><td>$397,470</td></tr>
-      <tr><td>3</td><td>$3,094</td><td>$1,818</td><td>$1,276</td><td>$396,194</td></tr>
-      <tr><td>6</td><td>$3,094</td><td>$1,797</td><td>$1,297</td><td>$393,861</td></tr>
-      <tr><td>12</td><td>$3,094</td><td>$1,750</td><td>$1,344</td><td>$388,273</td></tr>
-      <tr><td>60 (5 years)</td><td>$3,094</td><td>$1,441</td><td>$1,653</td><td>$351,778</td></tr>
-      <tr><td>150 (12.5 years)</td><td>$3,094</td><td>$838</td><td>$2,256</td><td>$227,641</td></tr>
-      <tr><td>300 (25 years)</td><td>$3,094</td><td>$11</td><td>$3,083</td><td>$0</td></tr>
-    </tbody>
-  </table>
-
-  <p>See the pattern? The payment stays the same ($3,094), but the split between interest and principal changes every single month. Interest starts high and drops to almost nothing. Principal starts low and eventually dominates.</p>
-
-  <p>Over 25 years, you'll make 300 payments of $3,094 = <strong>$928,200 total</strong>. Of that, <strong>$528,200 goes to interest</strong>. That's why your interest rate matters so much—a 0.5% difference on your rate could save you tens of thousands of dollars.</p>
-
-  <h2>Why Different Amortization Periods Change Everything in Canada</h2>
-
-  <p>Let's compare the same $400,000 loan at 5.5% across different Canadian amortization periods:</p>
-
-  <table>
-    <thead>
-      <tr>
-        <th>Amortization Period</th>
-        <th>Monthly Payment</th>
-        <th>Total Interest Paid</th>
-        <th>Total Amount Paid</th>
-      </tr>
-    </thead>
-    <tbody>
-      <tr><td>15 years</td><td>$3,687</td><td>$262,680</td><td>$662,680</td></tr>
-      <tr><td>20 years</td><td>$3,324</td><td>$396,760</td><td>$796,760</td></tr>
-      <tr><td>25 years</td><td>$3,094</td><td>$528,200</td><td>$928,200</td></tr>
-      <tr><td>30 years</td><td>$2,936</td><td>$656,560</td><td>$1,056,560</td></tr>
-    </tbody>
-  </table>
-
-  <p>This is the trade-off Canadian homebuyers face:</p>
-
-  <ul>
-    <li><strong>Shorter amortization (15 years):</strong> Higher monthly payment ($593 more than 25 years), but save $265,520 in interest. This works if your budget allows it.</li>
-    <li><strong>Longer amortization (30 years):</strong> Lower monthly payment ($158 less than 25 years), but pay an extra $128,360 in interest. Only choose this if cash flow is tight.</li>
-  </ul>
-
-  <p>Most Canadian first-time buyers choose 25 years—it balances affordability with reasonable interest costs. But if your household income is strong, moving to 20 years could save you over $130,000 in interest without dramatically impacting monthly cash flow.</p>
-
-  <h2>Common Mortgage Amortization Mistakes in Canada (And How to Avoid Them)</h2>
-
-  <h3>Mistake #1: Confusing Your Payment with "What Goes to Building Equity"</h3>
-  <p><strong>The Error:</strong> Assuming your $3,094 monthly payment is reducing your $400,000 loan evenly.</p>
-  <p>In reality, only $1,261 goes to principal in month one. The other $1,833 is pure interest cost.</p>
-  <p><strong>How to Avoid It:</strong> Request a complete amortization schedule from your lender. Actually <em>look</em> at it. See the numbers. This psychological shift matters—it's why many Canadians accelerate their mortgages early.</p>
-
-  <h3>Mistake #2: Not Understanding CMHC Insurance Impact</h3>
-  <p><strong>The Error:</strong> Thinking CMHC insurance is cheap because it's just a percentage.</p>
-  <p>On a $500,000 home with a 10% down payment ($50,000), you'd owe $450,000 + CMHC insurance (~$19,000) = $469,000 in total debt. At 5.5% over 25 years, CMHC adds ~$85,000 to your total interest cost.</p>
-  <p><strong>How to Avoid It:</strong> Run scenarios with our <a href="https://mortgagemasher.ca" class="inline">Canadian mortgage calculator</a>. Compare 15% down (minimal CMHC) vs 10% down vs 5% down. You'll see the real cost.</p>
-
-  <h3>Mistake #3: Ignoring Interest Rate Differences</h3>
-  <p><strong>The Error:</strong> "What's 0.5% difference? That's nothing."</p>
-  <p>On a $400,000 Canadian mortgage, 0.5% difference = ~$212/month difference = $76,320 over 25 years.</p>
-  <p><strong>How to Avoid It:</strong> Shop your mortgage rate with at least 3 lenders (banks, credit unions, mortgage brokers). Use our calculator to compare rates side-by-side.</p>
-
-  <h3>Mistake #4: Not Using Prepayment Options</h3>
-  <p><strong>The Error:</strong> Not realizing most Canadian mortgages let you pay extra toward principal.</p>
-  <p>Adding just $100/month to principal can shave 2-3 years off a 25-year mortgage and save $50,000+ in interest.</p>
-  <p><strong>How to Avoid It:</strong> Ask about prepayment privileges when you apply. Many lenders allow 15-20% annual prepayment without penalties. Make bonus payments when you can.</p>
-
-  <h3>Mistake #5: Stretching Your Budget by Choosing 30-Year Amortization</h3>
-  <p><strong>The Error:</strong> Opting for 30 years instead of 25 to lower payments by $158/month.</p>
-  <p>That's $1,896 per year in savings—but costs you $128,360 in extra interest.</p>
-  <p><strong>How to Avoid It:</strong> Get preapproved at 25 years. Once you own the home, live modestly if needed. As your income grows, make additional principal payments rather than stretching your original amortization.</p>
-
-  <h2>Tools to Calculate Your Canadian Amortization (Without Spreadsheet Pain)</h2>
-
-  <p>You can build an amortization schedule in Excel, but it's tedious and error-prone. It's easier to use a purpose-built tool.</p>
-
-  <p>Our <a href="https://mortgagemasher.ca" class="inline">free Canadian mortgage amortization calculator</a> does all of this instantly:</p>
-
-  <ul>
-    <li>Generate full amortization schedules month-by-month</li>
-    <li>See interest vs. principal breakdown visually</li>
-    <li>Calculate CMHC insurance costs automatically</li>
-    <li>Compare different interest rates, terms, and amortization periods</li>
-    <li>Model prepayment scenarios (bi-weekly payments, lump sums)</li>
-    <li>Download your schedule as a PDF or spreadsheet</li>
-  </ul>
-
-  <p>Just enter your loan amount, interest rate, amortization period, and down payment—and you've got a complete financial roadmap for the next 25-30 years.</p>
-
-  <div class="cta-box">
-    <h3>Ready to See Your Numbers?</h3>
-    <p>Stop guessing. Calculate your exact Canadian mortgage amortization schedule and see where every dollar of your payment goes.</p>
-    <a href="https://mortgagemasher.ca" class="cta-btn">Use Our Free Calculator</a>
+    <p class="article-disclaimer">Examples use a 4.5% rate for illustration only. This isn't a rate quote. Figures are rounded and assume monthly payments and a rate that stays the same for the full amortization, which won't happen in practice. This article is general information, not financial or mortgage advice. MortgageMasher.ca is not a lender or a mortgage brokerage.</p>
   </div>
+</article>
+</main>
+</main>
 
-  <h2>Final Thoughts: Why Amortization Matters for Your Canadian Future</h2>
-
-  <p>Understanding mortgage amortization isn't just about math—it's about power. When you see that $1,833 of your first payment goes to interest, it motivates you to shop harder for a lower rate. When you realize adding $100 to principal saves 2-3 years of payments, it changes your financial strategy.</p>
-
-  <p>The Canadian homebuyers who win are the ones who understand their mortgages deeply. They negotiate better rates. They choose realistic amortization periods. They make extra principal payments when they can. And they save tens of thousands of dollars over the life of the loan.</p>
-
-  <p>You now understand how amortization works in Canada. You've seen the formulas. You know the common mistakes. And you have a tool to model your specific situation.</p>
-
-  <p>The next step? Calculate your numbers. Get preapproved. And start building the home (and financial future) you actually want.</p>
-
-  <p style="margin-top:2rem;"><strong>Have questions about your Canadian mortgage?</strong> Our mortgage calculators cover down payment strategies, affordability checks, prepayment planning, and CMHC insurance costs—all designed for Canadian first-time buyers like you. Explore our full suite of <a href="https://mortgagemasher.ca" class="inline">free Canadian mortgage tools</a> today.</p>
-
-</div>
-
-<footer>
-  Sharpline · mortgagemasher.ca © 2026 &nbsp;·&nbsp;
-  <a href="index.html">Calculator</a> &nbsp;·&nbsp;
-  <a href="about.html">About</a> &nbsp;·&nbsp;
-  <a href="privacy.html">Privacy Policy</a> &nbsp;·&nbsp;
-  Not financial advice
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <a class="brand" href="index.html">MortgageMasher<span>.ca</span><img class="flag" src="img/flag-ca.svg" alt="" width="20" height="10"></a>
+        <p style="margin-top:.8rem;max-width:26rem;">Independent comparison of Canadian mortgage lenders, from someone who spent 28 years in banking and financial planning.</p>
+      </div>
+      <div>
+        <h4>Site</h4>
+        <ul>
+          <li><a href="index.html#lenders">Compare lenders</a></li>
+          <li><a href="index.html#calculator">Calculator</a></li>
+          <li><a href="index.html#checklist">Before you sign</a></li>
+          <li><a href="articles/index.html">Articles</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>About</h4>
+        <ul>
+          <li><a href="about.html">About</a></li>
+          <li><a href="disclosure.html">Affiliate disclosure</a></li>
+          <li><a href="privacy.html">Privacy policy</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="legal">
+      MortgageMasher.ca is operated by Sharpline Emergence Ltd., Chilliwack, BC. We are not a lender or a mortgage brokerage, and nothing on this site is financial advice. Some links are affiliate links: if you apply through them we may be paid, at no cost to you. <a href="disclosure.html">How we earn money</a>. Calculator results are estimates; your lender will confirm actual rates, payments and approval. © <span data-year>2026</span> Sharpline Emergence Ltd.
+    </div>
+  </div>
 </footer>
-
-<nav><a href="index.html">🏠 Calculator</a><a href="amortization-guide.html">📖 Amortization Guide</a><a href="about.html">About</a><a href="privacy.html">Privacy Policy</a></nav>
-
+<script src="js/site.js"></script>
 </body>
 </html>
