@@ -10,6 +10,8 @@
   url        : your affiliate link. Leave as "" and the card shows "Coming soon".
   cta        : button text
 
+  hidden     : true keeps the card off the site entirely (delete the line to show it).
+
   Keep "placeholder: true" until the lender has approved you; those cards show a dashed outline.
 */
 window.LENDERS = [
@@ -25,7 +27,8 @@ window.LENDERS = [
     note: "Your banker's take on who this lender suits.",
     url: "",
     cta: "Check rates",
-    placeholder: true
+    placeholder: true,
+    hidden: true
   },
   {
     name: "Ratehub.ca",
@@ -51,6 +54,7 @@ window.LENDERS = [
     note: "",
     url: "",
     cta: "Talk to a broker",
-    placeholder: true
+    placeholder: true,
+    hidden: true
   }
 ];

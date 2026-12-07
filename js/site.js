@@ -24,8 +24,14 @@
       '<ul>'+(l.highlights||[]).map(function(h){return '<li>'+esc(h)+'</li>';}).join('')+'</ul>'+
       (l.note?'<p class="note">“'+esc(l.note)+'”</p>':'')+btn+'</article>';
   }
+  var LIVE=window.LENDERS.filter(function(l){return !l.hidden;});
+  // Hide filter chips that have no visible lenders
+  document.querySelectorAll('.chip').forEach(function(c){
+    var f=c.dataset.filter;
+    if(f!=='all'&&!LIVE.some(function(l){return (l.bestFor||[]).indexOf(f)>-1;}))c.hidden=true;
+  });
   function render(f){
-    var list=window.LENDERS.filter(function(l){return f==='all'||(l.bestFor||[]).indexOf(f)>-1;});
+    var list=LIVE.filter(function(l){return f==='all'||(l.bestFor||[]).indexOf(f)>-1;});
     grid.innerHTML=list.length?list.map(card).join(''):'<p>No lenders listed for this yet.</p>';
   }
   document.querySelectorAll('.chip').forEach(function(c){
