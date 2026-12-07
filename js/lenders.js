@@ -44,17 +44,17 @@ window.LENDERS = [
     cta: "Compare rates on Ratehub"
   },
   {
-    name: "Lender partner #3",
+    name: "Homewise",
     type: "Mortgage brokerage",
-    bestFor: ["self-employed", "refinancing"],
+    bestFor: ["buying", "first-time", "renewing", "refinancing", "self-employed"],
     highlights: [
-      "Add 2–4 points about what this partner does well",
-      "Example: options for non-traditional income"
+      "Online brokerage that shops 30+ banks and lenders for you",
+      "Handles pre-approval, purchase, renewal, switching and refinancing",
+      "A personal advisor guides you from application to closing",
+      "Licensed in BC and most other provinces"
     ],
-    note: "",
-    url: "",
-    cta: "Talk to a broker",
-    placeholder: true,
-    hidden: true
+    note: "Worth a call if your file isn't simple, like self-employed income or a refinance, where a broker can find a lender that fits.",
+    url: "https://homewisepartners.com/sharplineemergenceltd",
+    cta: "Get a quote from Homewise"
   }
 ];
