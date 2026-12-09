@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /sandbox/
+
+Sitemap: https://mortgagemasher.ca/sitemap.xml
