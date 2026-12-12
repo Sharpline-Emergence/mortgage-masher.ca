@@ -141,6 +141,7 @@ section{padding:4rem 0}
 .prose h2{font-size:1.5rem;margin:2.2rem 0 .7rem}
 .prose p,.prose li{color:var(--ink-soft);margin-bottom:.9rem}
 .prose ul{padding-left:1.3rem;margin-bottom:1rem}
+.prose ol{padding-left:1.3rem;margin-bottom:1rem}
 .prose .panel{margin:1.5rem 0}
 .form-msg{display:none;margin-top:1rem;padding:.8rem 1rem;border-radius:10px;font-size:.95rem}
 .form-msg.ok{background:var(--pine-pale);color:var(--pine)}
