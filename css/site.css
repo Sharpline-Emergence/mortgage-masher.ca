@@ -132,6 +132,9 @@ section{padding:4rem 0}
 .faq summary::after{content:'+';font-size:1.3rem;color:var(--accent);line-height:1}
 .faq details[open] summary::after{content:'−'}
 .faq details p{padding-bottom:1.1rem;color:var(--ink-soft)}
+.faq details p.qa-more{margin-top:-.5rem;font-weight:600}
+.faq .qa-group{font-size:1.45rem;margin:2.4rem 0 1rem}
+.faq .qa-group:first-child{margin-top:0}
 
 /* Prose pages */
 .page-hero{padding:3.5rem 0 1.5rem}
